@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>유니의 초특가 모음</title>
+<meta name="description" content="오늘 유니 카톡방에 올라온 생필품·먹거리 특가 모음">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M8 26h48l-6 28H14z' fill='%2322a45d'/%3E%3Cpath d='M20 26l8-14M44 26l-8-14' stroke='%23f5c518' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{--g:#1f9d55;--g2:#e8f7ee;--y:#ffd43b;--y2:#fff8db;--ink:#1d2b22;--sub:#5b6b60;--line:#dfe8e2;--r:16px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+  color:var(--ink);background:#f6faf7;font-size:17px;line-height:1.5}
+a{color:inherit}
+.wrap{max-width:560px;margin:0 auto;padding:0 14px 40px}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+.top{max-width:560px;margin:0 auto;display:flex;align-items:center;gap:10px;padding:10px 14px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:19px;text-decoration:none;flex:1;min-width:0}
+.logo svg{width:34px;height:34px;flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:48px;padding:0 16px;border-radius:999px;
+  border:0;font:inherit;font-weight:700;cursor:pointer;text-decoration:none}
+.btn-g{background:var(--g);color:#fff}
+.btn-y{background:var(--y);color:#3b2f00}
+.btn-o{background:#fff;color:var(--g);border:2px solid var(--g)}
+.btn-sm{min-height:40px;padding:0 14px;font-size:15px}
+.req{width:100%;margin:14px 0 0}
+.banner{margin:14px 0;border-radius:var(--r);background:linear-gradient(135deg,var(--g) 0%,#2bb673 100%);color:#fff;padding:18px 18px 16px}
+.banner small{display:block;opacity:.9;font-size:15px}
+.banner b{display:block;font-size:22px;margin:2px 0 12px}
+.cats{display:flex;gap:8px;overflow-x:auto;padding:4px 0 8px;scrollbar-width:none}
+.cats::-webkit-scrollbar{display:none}
+.cat{flex:none;display:flex;flex-direction:column;align-items:center;gap:4px;width:74px;padding:8px 2px;border-radius:14px;
+  background:#fff;border:2px solid var(--line);font:inherit;font-size:13px;font-weight:600;color:var(--ink);cursor:pointer}
+.cat svg{width:30px;height:30px;stroke:var(--g);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cat[aria-pressed=true]{border-color:var(--g);background:var(--g2)}
+h2{font-size:20px;margin:18px 0 8px}
+.tools{display:flex;gap:8px}
+.tools input,.tools select{min-height:46px;border:2px solid var(--line);border-radius:12px;padding:0 12px;font:inherit;font-size:16px;background:#fff}
+.tools input{flex:1;min-width:0}
+.list{display:grid;gap:12px;margin-top:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.card .cat-tag{display:inline-block;font-size:13px;font-weight:700;color:var(--g);background:var(--g2);border-radius:999px;padding:2px 10px}
+.card h3{font-size:18px;margin:8px 0 2px;line-height:1.4}
+.opt{color:var(--sub);font-size:15px}
+.price{font-size:26px;font-weight:800;margin:8px 0 0}
+.price small{font-size:15px;font-weight:600;color:var(--sub);margin-left:4px}
+.unit{font-size:15px;color:var(--sub)}
+.pick{margin:10px 0 0;background:var(--y2);border-radius:12px;padding:10px 12px;font-size:15px}
+.pick b{color:#c48a00;letter-spacing:1px}
+.dl{margin-top:8px;font-size:15px;font-weight:700;color:#d9480f}
+.dis{margin-top:8px;font-size:12.5px;color:var(--sub)}
+.buy{width:100%;margin-top:12px;font-size:18px}
+.empty{text-align:center;background:#fff;border:2px dashed var(--line);border-radius:var(--r);padding:30px 18px;color:var(--sub)}
+.empty .btn{margin-top:14px}
+.note{margin-top:26px;font-size:14px;color:var(--sub);background:#fff;border-radius:var(--r);padding:14px 16px;border:1px solid var(--line)}
+.note b{color:var(--ink)}
+footer{text-align:center;color:var(--sub);font-size:13px;margin-top:18px}
+dialog{border:0;border-radius:20px;padding:0;width:min(92vw,440px)}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+.dlg{padding:20px}
+.dlg h3{margin:0 0 4px;font-size:20px}
+.dlg p{margin:0 0 12px;color:var(--sub);font-size:15px}
+.dlg label{display:block;font-weight:700;margin:12px 0 6px}
+.dlg input,.dlg textarea{width:100%;border:2px solid var(--line);border-radius:12px;padding:12px;font:inherit;font-size:16px}
+.dlg textarea{min-height:84px;resize:vertical}
+.dlg .row{display:flex;gap:8px;margin-top:16px}
+.dlg .row .btn{flex:1}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.msg{margin-top:10px;font-weight:700;color:var(--g)}
+.msg.err{color:#c92a2a}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <a class="logo" href="./">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M20 26l8-14M44 26l-8-14" stroke="#f5c518" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M6 26h52l-6 28H12z" fill="#1f9d55"/><path d="M22 34v12M32 34v12M42 34v12" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
+      <span>유니의 초특가 모음</span>
+    </a>
+    <a class="btn btn-y btn-sm js-kakao" href="#" target="_blank" rel="noopener">핫딜방</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <button class="btn btn-o req" type="button" id="openReq">🙋 원하는 상품 요청하기</button>
+
+  <section class="banner">
+    <small>생필품 · 먹거리</small>
+    <b>우리집 장보기 특가 알림방</b>
+    <a class="btn btn-y js-kakao" href="#" target="_blank" rel="noopener">💬 카톡으로 특가 받기</a>
+  </section>
+
+  <nav class="cats" id="cats" aria-label="분야"></nav>
+
+  <h2>오늘의 특가 상품</h2>
+  <div class="tools">
+    <input id="q" type="search" placeholder="상품 검색" aria-label="상품 검색">
+    <select id="sort" aria-label="정렬">
+      <option value="pick">추천순</option>
+      <option value="low">낮은 가격순</option>
+      <option value="new">최근순</option>
+    </select>
+  </div>
+  <div class="list" id="list" aria-live="polite"></div>
+
+  <section class="note">
+    <b>가격 확인 기준</b><br>
+    누구나 받을 수 있는 가격(판매자 쿠폰·특가 포함)을 기준으로 적었어요. 첫 구매 쿠폰, 개인 쿠폰, 멤버십 할인은 빼고 계산했어요.
+    가격·재고·마감은 수시로 바뀌니 <b>결제 전에 최종 금액을 꼭 확인</b>해 주세요.<br><br>
+    이 페이지의 구매 버튼은 제휴 링크예요. 링크로 구매하시면 유니가 일정액의 수수료를 받을 수 있어요. 구매하시는 가격은 똑같아요.
+  </section>
+  <footer id="upd"></footer>
+</main>
+
+<dialog id="dlg">
+  <form class="dlg" id="reqForm">
+    <h3>원하는 상품 요청하기</h3>
+    <p>유니가 다음 장보기 때 찾아볼게요. 이름·연락처는 받지 않아요.</p>
+    <label for="item">찾는 상품 <span style="color:#c92a2a">*</span></label>
+    <input id="item" name="item" maxlength="100" required placeholder="예) 물티슈, 계란, 섬유유연제">
+    <label for="cond">원하는 조건 (선택)</label>
+    <textarea id="cond" name="cond" maxlength="200" placeholder="예) 캡 있는 100매, 30구, 평소 쓰는 용량"></textarea>
+    <div class="hp" aria-hidden="true"><label>홈페이지<input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <div class="msg" id="reqMsg" role="status"></div>
+    <div class="row">
+      <button class="btn btn-o" type="button" id="closeReq">닫기</button>
+      <button class="btn btn-g" type="submit" id="sendReq">요청 보내기</button>
+    </div>
+  </form>
+</dialog>
+
+<script>
+(function(){
+  var ICON = {
+    "전체":'<svg viewBox="0 0 32 32"><rect x="5" y="5" width="9" height="9" rx="2"/><rect x="18" y="5" width="9" height="9" rx="2"/><rect x="5" y="18" width="9" height="9" rx="2"/><rect x="18" y="18" width="9" height="9" rx="2"/></svg>',
+    "생활용품":'<svg viewBox="0 0 32 32"><path d="M6 15 16 6l10 9"/><path d="M9 13v13h14V13"/><path d="M14 26v-7h4v7"/></svg>',
+    "주방·세탁":'<svg viewBox="0 0 32 32"><rect x="6" y="5" width="20" height="22" rx="3"/><circle cx="16" cy="17" r="6"/><path d="M10 9h3"/></svg>',
+    "육아":'<svg viewBox="0 0 32 32"><path d="M13 4h6v4h-6z"/><path d="M12 8h8l1 4v14a2 2 0 0 1-2 2h-6a2 2 0 0 1-2-2V12z"/><path d="M12 16h8M12 21h8"/></svg>',
+    "식품·음료":'<svg viewBox="0 0 32 32"><path d="M8 10h16l-2 17H10z"/><path d="M7 10h18"/><path d="M17 10l2-6h4"/></svg>',
+    "뷰티·위생":'<svg viewBox="0 0 32 32"><path d="M16 4c4 6 7 10 7 14a7 7 0 0 1-14 0c0-4 3-8 7-14z"/><path d="M13 19a3 3 0 0 0 3 3"/></svg>'
+  };
+  var CATS = ["전체","생활용품","주방·세탁","육아","식품·음료","뷰티·위생"];
+  var CAT_MAP = {"MZ뷰티":"뷰티·위생"};
+  var state = {cat:"전체", q:"", sort:"pick"}, data = {items:[]};
+  var $ = function(id){return document.getElementById(id)};
+
+  function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+  function won(n){return Number(n).toLocaleString("ko-KR")+"원"}
+  function safeUrl(u){return /^https:\/\//.test(u||"")?u:"#"}
+
+  $("cats").innerHTML = CATS.map(function(c){
+    return '<button class="cat" type="button" data-cat="'+c+'" aria-pressed="'+(c==="전체")+'">'+ICON[c]+'<span>'+c+'</span></button>';
+  }).join("");
+  $("cats").addEventListener("click", function(e){
+    var b = e.target.closest(".cat"); if(!b) return;
+    state.cat = b.getAttribute("data-cat");
+    [].forEach.call(document.querySelectorAll(".cat"), function(x){x.setAttribute("aria-pressed", x===b)});
+    render();
+  });
+  $("q").addEventListener("input", function(){state.q = this.value.trim().toLowerCase(); render()});
+  $("sort").addEventListener("change", function(){state.sort = this.value; render()});
+
+  function live(it){return !it.expires_at || new Date(it.expires_at).getTime() > Date.now()}
+
+  function render(){
+    var items = (data.items||[]).filter(live).filter(function(it){
+      var c = CAT_MAP[it.category] || it.category;
+      if(state.cat!=="전체" && c!==state.cat) return false;
+      if(state.q && (it.title+" "+(it.option||"")).toLowerCase().indexOf(state.q)<0) return false;
+      return true;
+    });
+    items.sort(function(a,b){
+      if(state.sort==="low") return (a.price||1e12)-(b.price||1e12);
+      if(state.sort==="new") return String(b.sent_at).localeCompare(String(a.sent_at));
+      return (b.hearts||0)-(a.hearts||0) || String(b.sent_at).localeCompare(String(a.sent_at));
+    });
+    var el = $("list");
+    if(!items.length){
+      var none = !(data.items||[]).filter(live).length;
+      el.innerHTML = '<div class="empty">'+(none
+        ? '지금 이곳에 올라온 특가가 없어요.<br>오늘 특가는 카톡방에서 가장 먼저 받아보세요.<br><a class="btn btn-y js-kakao" href="'+esc(safeUrl(data.kakao_url))+'" target="_blank" rel="noopener">💬 카톡으로 특가 받기</a>'
+        : '찾는 조건에 맞는 상품이 없어요.')+'</div>';
+      return;
+    }
+    el.innerHTML = items.map(function(it){
+      var hearts = it.hearts ? "♥".repeat(Math.min(5,it.hearts)) : "";
+      return '<article class="card">'+
+        '<span class="cat-tag">'+esc(CAT_MAP[it.category]||it.category||"특가")+'</span>'+
+        '<h3>'+esc(it.title)+'</h3>'+
+        (it.option?'<div class="opt">'+esc(it.option)+'</div>':'')+
+        (it.price?'<div class="price">'+won(it.price)+'<small>'+esc(it.shipping||"배송비 포함")+'</small></div>':'<div class="price" style="font-size:18px">가격은 링크에서 확인해 주세요</div>')+
+        (it.unit_price?'<div class="unit">'+esc(it.unit_price)+'</div>':'')+
+        ((hearts||it.pick)?'<div class="pick">유니픽 <b>'+hearts+'</b> '+esc(it.pick||"")+'</div>':'')+
+        '<div class="dl">⏰ '+esc(it.deadline_text||"마감 시각 미공개")+'</div>'+
+        '<a class="btn btn-g buy" href="'+esc(safeUrl(it.link))+'" target="_blank" rel="noopener sponsored">구매하러 가기</a>'+
+        '<div class="dis">'+esc(it.disclosure||"")+'</div>'+
+      '</article>';
+    }).join("");
+  }
+
+  function setKakao(u){
+    [].forEach.call(document.querySelectorAll(".js-kakao"), function(a){a.href = safeUrl(u)});
+  }
+
+  fetch("deals.json?t="+Date.now(), {cache:"no-store"}).then(function(r){return r.json()}).then(function(j){
+    data = j || {items:[]};
+    setKakao(data.kakao_url);
+    if(data.updated_at){ $("upd").textContent = "마지막 업데이트 "+new Date(data.updated_at).toLocaleString("ko-KR",{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"}); }
+    render();
+  }).catch(function(){ render(); });
+  setInterval(render, 60000);
+
+  // 상품 요청
+  var dlg = $("dlg");
+  $("openReq").addEventListener("click", function(){ $("reqMsg").textContent=""; dlg.showModal ? dlg.showModal() : dlg.setAttribute("open",""); });
+  $("closeReq").addEventListener("click", function(){ dlg.close ? dlg.close() : dlg.removeAttribute("open"); });
+  $("reqForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var f = e.target, msg = $("reqMsg"), btn = $("sendReq");
+    if(!data.request_url){ msg.className="msg err"; msg.textContent="요청함을 준비 중이에요. 카톡방에 남겨 주세요!"; return; }
+    var last = Number(localStorage.getItem("yuniReqAt")||0);
+    if(Date.now()-last < 30000){ msg.className="msg err"; msg.textContent="조금 뒤에 다시 보내 주세요."; return; }
+    btn.disabled = true;
+    var body = new URLSearchParams({item:f.item.value.trim(), cond:f.cond.value.trim(), website:f.website.value});
+    fetch(data.request_url, {method:"POST", mode:"no-cors", body:body}).then(function(){
+      localStorage.setItem("yuniReqAt", String(Date.now()));
+      msg.className="msg"; msg.textContent="요청을 받았어요! 유니가 찾아볼게요 🧺";
+      f.reset();
+    }).catch(function(){
+      msg.className="msg err"; msg.textContent="보내지 못했어요. 잠시 뒤 다시 시도해 주세요.";
+    }).then(function(){ btn.disabled = false; });
+  });
+})();
+</script>
+</body>
+</html>
