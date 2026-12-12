@@ -1,6 +1,6 @@
 {
- "version": "20261212100012",
- "updated_at": "2026-12-12T10:00:12+09:00",
+ "version": "20261212100511",
+ "updated_at": "2026-12-12T10:05:11+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "",
  "items": [
@@ -54,6 +54,23 @@
    "link": "https://link.coupang.com/a/jpcqSbX6u4",
    "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
    "sent_at": "2026-12-12T10:00:12+09:00"
+  },
+  {
+   "id": 7,
+   "platform": "coupang",
+   "category": "뷰티·위생",
+   "title": "2080 퓨어치약 핑크마일드민트향",
+   "option": "150g · 6개",
+   "price": 8250,
+   "shipping": "로켓배송",
+   "unit_price": "1개 1,375원 (10g당 92원)",
+   "hearts": 5,
+   "pick": "치약 6개가 5,850원, 67% 할인으로 오늘 최고 할인율",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-13T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jpcLr3IlnU",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-12T10:05:11+09:00"
   }
  ]
 }
