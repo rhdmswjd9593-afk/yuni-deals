@@ -1,6 +1,6 @@
 {
- "version": "20261212110511",
- "updated_at": "2026-12-12T11:05:11+09:00",
+ "version": "20261212120013",
+ "updated_at": "2026-12-12T12:00:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "",
  "items": [
@@ -105,6 +105,23 @@
    "link": "https://link.coupang.com/a/jpcisLIed2",
    "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
    "sent_at": "2026-12-12T11:05:11+09:00"
+  },
+  {
+   "id": 8,
+   "platform": "coupang",
+   "category": "뷰티·위생",
+   "title": "씨드비 프리미엄 물염색 시즌2 미디엄브라운",
+   "option": "4포 · 1개",
+   "price": 10500,
+   "shipping": "로켓배송",
+   "unit_price": "1포 약 2,625원 (10,500원 ÷ 4)",
+   "hearts": 4,
+   "pick": "집에서 쉽게 하는 물염색 4개입을 반값인 1만원에 판매",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-13T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jpcW4FfLR6",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-12T12:00:13+09:00"
   }
  ]
 }
