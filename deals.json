@@ -1,6 +1,6 @@
 {
- "version": "20261212090512",
- "updated_at": "2026-12-12T09:05:12+09:00",
+ "version": "20261212100012",
+ "updated_at": "2026-12-12T10:00:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "",
  "items": [
@@ -37,6 +37,23 @@
    "link": "https://link.coupang.com/a/jpb0ING13Q",
    "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
    "sent_at": "2026-12-12T09:05:12+09:00"
+  },
+  {
+   "id": 5,
+   "platform": "coupang",
+   "category": "육아",
+   "title": "코멧 시그니처 아기물티슈 엠보싱 캡형 저자극",
+   "option": "",
+   "price": 11690,
+   "shipping": "로켓배송",
+   "unit_price": "1매당 12원",
+   "hearts": 5,
+   "pick": "늘 떨어지는 아기물티슈를 58% 할인해 9,990원에 판매",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-13T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jpcqSbX6u4",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-12T10:00:12+09:00"
   }
  ]
 }
