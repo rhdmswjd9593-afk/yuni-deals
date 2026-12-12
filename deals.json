@@ -1,6 +1,6 @@
 {
- "version": "20261212120511",
- "updated_at": "2026-12-12T12:05:11+09:00",
+ "version": "20261212130014",
+ "updated_at": "2026-12-12T13:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "",
  "items": [
@@ -139,6 +139,23 @@
    "link": "https://link.coupang.com/a/jpc7hgkkyy",
    "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
    "sent_at": "2026-12-12T12:05:10+09:00"
+  },
+  {
+   "id": 6,
+   "platform": "coupang",
+   "category": "육아",
+   "title": "리복키즈 아동용 액티브 반집업 기모 셋업",
+   "option": "",
+   "price": 58900,
+   "shipping": "무료배송",
+   "unit_price": "",
+   "hearts": 3,
+   "pick": "겨울용 리복 아동 기모 셋업을 56% 할인",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-13T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jpcBLQosoe",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-12T13:00:13+09:00"
   }
  ]
 }
