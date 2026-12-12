@@ -1,6 +1,6 @@
 {
- "version": "20261212120013",
- "updated_at": "2026-12-12T12:00:13+09:00",
+ "version": "20261212120511",
+ "updated_at": "2026-12-12T12:05:11+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "",
  "items": [
@@ -122,6 +122,23 @@
    "link": "https://link.coupang.com/a/jpcW4FfLR6",
    "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
    "sent_at": "2026-12-12T12:00:13+09:00"
+  },
+  {
+   "id": 9,
+   "platform": "coupang",
+   "category": "생활용품",
+   "title": "디누스 밤하늘고래 1인용 양면 전기방석 JH1018A",
+   "option": "1인용",
+   "price": 18900,
+   "shipping": "로켓배송",
+   "unit_price": "",
+   "hearts": 4,
+   "pick": "겨울철 필수 전기방석을 37% 할인해 1만원대에 판매",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-13T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jpc7hgkkyy",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-12T12:05:10+09:00"
   }
  ]
 }
