@@ -1,6 +1,6 @@
 {
- "version": "20261212130511",
- "updated_at": "2026-12-12T13:05:11+09:00",
+ "version": "20261212140015",
+ "updated_at": "2026-12-12T14:00:15+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "",
  "items": [
@@ -173,6 +173,23 @@
    "link": "https://link.coupang.com/a/jpdfXerNLw",
    "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
    "sent_at": "2026-12-12T13:05:11+09:00"
+  },
+  {
+   "id": 11,
+   "platform": "coupang",
+   "category": "생활용품",
+   "title": "세스코 워터 스마트핏 미니 정수기 EW-210",
+   "option": "방문설치 · 1대",
+   "price": 161150,
+   "shipping": "무료배송",
+   "unit_price": "",
+   "hearts": 3,
+   "pick": "방문설치되는 세스코 미니정수기를 66% 할인해 10만원 이하에 판매",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-13T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jpdqoBUTrU",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-12T14:00:14+09:00"
   }
  ]
 }
