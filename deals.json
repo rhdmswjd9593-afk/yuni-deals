@@ -1,6 +1,6 @@
 {
- "version": "20261212110016",
- "updated_at": "2026-12-12T11:00:16+09:00",
+ "version": "20261212110511",
+ "updated_at": "2026-12-12T11:05:11+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "",
  "items": [
@@ -88,6 +88,23 @@
    "link": "https://link.coupang.com/a/jpb9kw325Y",
    "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
    "sent_at": "2026-12-12T11:00:15+09:00"
+  },
+  {
+   "id": 4,
+   "platform": "coupang",
+   "category": "주방·세탁",
+   "title": "까사베니 연마제 없는 스테인레스 김치통",
+   "option": "1.8L · 1개",
+   "price": 12750,
+   "shipping": "로켓배송 · 19,800원 이상 무료배송",
+   "unit_price": "1개당 12,750원",
+   "hearts": 4,
+   "pick": "연마제 없는 스텐 김치통을 52% 할인해 9천원대에 판매",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-13T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jpcisLIed2",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-12T11:05:11+09:00"
   }
  ]
 }
