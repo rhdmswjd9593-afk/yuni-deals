@@ -1,7 +1,25 @@
 {
- "version": "20261212000001",
- "updated_at": "2026-12-12T00:00:01+09:00",
+ "version": "20261212090016",
+ "updated_at": "2026-12-12T09:00:16+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "",
- "items": []
+ "items": [
+  {
+   "id": 1,
+   "platform": "coupang",
+   "category": "주방·세탁",
+   "title": "피지 모락셀라 냄새제거 세탁세제 코튼향",
+   "option": "2.1L · 1개",
+   "price": 15950,
+   "shipping": "로켓배송",
+   "unit_price": "100ml당 760원",
+   "hearts": 5,
+   "pick": "60% 할인한 실내건조 냄새제거 세제로, 늘 쓰는 생필품을 싸게 살 기회",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-13T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jpbQH0d8Hk",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-12T09:00:16+09:00"
+  }
+ ]
 }
