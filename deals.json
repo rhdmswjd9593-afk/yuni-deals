@@ -1,6 +1,6 @@
 {
- "version": "20261213170514",
- "updated_at": "2026-12-13T17:05:14+09:00",
+ "version": "20261213180015",
+ "updated_at": "2026-12-13T18:00:15+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -417,6 +417,29 @@
    "discount": "36%",
    "today_deal": false,
    "price_from": false
+  },
+  {
+   "id": 68,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "크리스탈 생수 무라벨 2L 12개",
+   "option": "2L · 12개",
+   "price": 6000,
+   "shipping": "무료배송",
+   "unit_price": "2L 1병 약 500원부터 (6,000÷12)",
+   "hearts": 5,
+   "pick": "무라벨 생수 2L 12개가 6,000원에 무료배송이고 30일 최저가, 리뷰 1,900개",
+   "deadline_text": "12/14 00:00 마감",
+   "expires_at": "2026-12-14T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/BMapEv3t",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-13T18:00:14+09:00",
+   "image": "",
+   "checked_at": "2026-12-13T10:04:07+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
+   "price_from": true
   }
  ]
 }
