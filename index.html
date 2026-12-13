@@ -341,8 +341,8 @@ dialog::backdrop{background:rgba(10,20,14,.5)}
     var img = it.image ? '<img src="'+esc(safeUrl(it.image))+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(document.createRange().createContextualFragment(window.__bag))">' : BAG;
     var hearts = it.hearts ? "♥".repeat(Math.min(5,it.hearts)) : "";
     var price = it.price
-      ? '<div class="pr"><span class="won">'+Number(it.price).toLocaleString("ko-KR")+'<span>원</span></span></div>'+
-        '<div class="ship">'+esc(it.shipping||"배송비는 상품 화면에서 확인")+'</div>'
+      ? '<div class="pr">'+(it.price_from?'<span class="ship" style="margin:0">최대 할인 시</span>':'')+'<span class="won">'+Number(it.price).toLocaleString("ko-KR")+'<span>원'+(it.price_from?'부터':'')+'</span></span></div>'+
+        '<div class="ship">'+esc(it.shipping||"배송비는 상품 화면에서 확인")+(it.price_from?' · 카드·쿠폰 조건에 따라 결제 금액이 달라질 수 있어요':'')+'</div>'
       : '<div class="pr"><span class="won" style="font-size:19px">가격은 상품 화면에서 확인</span></div>';
     var rem = left(it), urgent = rem && (new Date(it.expires_at).getTime()-Date.now() < 6*36e5);
     var dl = '<span class="dl'+(urgent?'':' calm')+'">⏰ '+esc(rem ? (it.deadline_text||"")+(it.deadline_text?" · ":"")+rem : (it.deadline_text||"마감 시각 미공개"))+'</span>';
