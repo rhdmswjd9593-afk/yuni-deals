@@ -1,6 +1,6 @@
 {
- "version": "20261213190516",
- "updated_at": "2026-12-13T19:05:16+09:00",
+ "version": "20261213200034",
+ "updated_at": "2026-12-13T20:00:34+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -509,6 +509,29 @@
    "discount": "",
    "today_deal": false,
    "price_from": true
+  },
+  {
+   "id": 36,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "할리스 바닐라 딜라이트 로우슈거 450ml 24개",
+   "option": "450ml · 24개",
+   "price": 25020,
+   "shipping": "무료배송",
+   "unit_price": "25,020원 ÷ 24병 = 1병당 약 1,043원",
+   "hearts": 5,
+   "pick": "할리스 450ml 24개가 정가에서 67% 내린 25,020원(병당 약 1,040원)이고, 30일 최저가에 리뷰도 2,600개가 넘음",
+   "deadline_text": "12/14 00:00 마감",
+   "expires_at": "2026-12-14T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/hBjpbbH1",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-13T20:00:34+09:00",
+   "image": "",
+   "checked_at": "2026-12-13T07:03:38+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": true,
+   "price_from": false
   }
  ]
 }
