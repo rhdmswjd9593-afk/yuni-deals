@@ -1,7 +1,30 @@
 {
- "version": "20261213001652",
- "updated_at": "2026-12-13T00:16:52+09:00",
+ "version": "20261213090013",
+ "updated_at": "2026-12-13T09:00:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
- "items": []
+ "items": [
+  {
+   "id": 12,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "환타 제로 오렌지 350ml 24캔",
+   "option": "350ml · 24캔",
+   "price": 16010,
+   "shipping": "로켓배송",
+   "unit_price": "100ml당 191원 · 1캔 약 667원",
+   "hearts": 5,
+   "pick": "환타 제로 24캔 49% 할인, 캔당 약 495원으로 쟁여두기 좋음",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-14T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jqQJVugGs0",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-13T09:00:13+09:00",
+   "image": "",
+   "checked_at": "2026-12-13T07:02:00+09:00",
+   "lowest_30d": false,
+   "discount": "49%",
+   "today_deal": false
+  }
+ ]
 }
