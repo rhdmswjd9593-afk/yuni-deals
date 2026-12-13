@@ -1,6 +1,6 @@
 {
- "version": "20261213120015",
- "updated_at": "2026-12-13T12:00:15+09:00",
+ "version": "20261213120513",
+ "updated_at": "2026-12-13T12:05:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -163,6 +163,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 40,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "제주 효돈 감귤 중대과 10kg",
+   "option": "10kg · 1박스",
+   "price": 11110,
+   "shipping": "무료배송",
+   "unit_price": "11,110원 ÷ 10kg = 1kg당 1,111원",
+   "hearts": 4,
+   "pick": "제주 효돈 감귤 10kg이 정가 42,900원에서 74% 내린 11,110원이고 30일 최저가로 지금이 제철",
+   "deadline_text": "12/14 00:00 마감",
+   "expires_at": "2026-12-14T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/9GAFvOI6",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-13T12:05:13+09:00",
+   "image": "",
+   "checked_at": "2026-12-13T07:03:38+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
