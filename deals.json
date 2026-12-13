@@ -1,6 +1,6 @@
 {
- "version": "20261213150512",
- "updated_at": "2026-12-13T15:05:12+09:00",
+ "version": "20261213160017",
+ "updated_at": "2026-12-13T16:00:17+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -323,6 +323,29 @@
    "checked_at": "2026-12-13T07:02:00+09:00",
    "lowest_30d": false,
    "discount": "37%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 16,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "하늘보리 에코 무라벨 1.5L 12병",
+   "option": "1.5L · 12병",
+   "price": 14760,
+   "shipping": "로켓배송 (19,800원 이상 무료배송)",
+   "unit_price": "100ml당 82원 · 1병 1,230원",
+   "hearts": 4,
+   "pick": "하늘보리 1.5L 12병 19% 할인, 매일 마시는 음료라 실속 있음",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-14T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jqRubY5C5k",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-13T16:00:17+09:00",
+   "image": "",
+   "checked_at": "2026-12-13T07:02:00+09:00",
+   "lowest_30d": false,
+   "discount": "19%",
    "today_deal": false,
    "price_from": false
   }
