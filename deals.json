@@ -1,6 +1,6 @@
 {
- "version": "20261213160017",
- "updated_at": "2026-12-13T16:00:17+09:00",
+ "version": "20261213160514",
+ "updated_at": "2026-12-13T16:05:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -347,6 +347,29 @@
    "lowest_30d": false,
    "discount": "19%",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 41,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "산과들에 윤서의달밤 30g 20봉",
+   "option": "30g · 20봉",
+   "price": 10530,
+   "shipping": "무료배송",
+   "unit_price": "10,530원 ÷ 20봉 = 1봉당 약 527원",
+   "hearts": 4,
+   "pick": "맛밤 30g 20봉이 59% 할인된 10,530원이고, 리뷰 1,900개 이상에 평점 4.7인 간식",
+   "deadline_text": "12/14 00:00 마감",
+   "expires_at": "2026-12-14T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/78y3JfY7",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-13T16:05:14+09:00",
+   "image": "",
+   "checked_at": "2026-12-13T07:03:38+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
