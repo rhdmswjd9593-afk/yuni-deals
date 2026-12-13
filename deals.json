@@ -1,6 +1,6 @@
 {
- "version": "20261213100701",
- "updated_at": "2026-12-13T10:07:01+09:00",
+ "version": "20261213110021",
+ "updated_at": "2026-12-13T11:00:21+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -95,6 +95,29 @@
    "discount": "28%",
    "today_deal": false,
    "price_from": false
+  },
+  {
+   "id": 70,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "오뚜기밥 흰밥 150g 30개",
+   "option": "150g · 30개",
+   "price": 25000,
+   "shipping": "무료배송",
+   "unit_price": "1개 약 833원부터 (25,000÷30)",
+   "hearts": 5,
+   "pick": "오뚜기밥 30개가 25,000원으로 한 개 833원꼴인 생필품, 30일 최저가",
+   "deadline_text": "12/14 00:00 마감",
+   "expires_at": "2026-12-14T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/lEwX6jQw",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-13T11:00:16+09:00",
+   "image": "",
+   "checked_at": "2026-12-13T10:04:07+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
+   "price_from": true
   }
  ]
 }
