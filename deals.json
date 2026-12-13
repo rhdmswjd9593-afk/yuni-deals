@@ -1,6 +1,6 @@
 {
- "version": "20261213160514",
- "updated_at": "2026-12-13T16:05:14+09:00",
+ "version": "20261213170013",
+ "updated_at": "2026-12-13T17:00:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -368,6 +368,29 @@
    "image": "",
    "checked_at": "2026-12-13T07:03:38+09:00",
    "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 37,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "소소락 시대 순살 돈까스 130g 10개",
+   "option": "130g · 10개",
+   "price": 12900,
+   "shipping": "무료배송",
+   "unit_price": "12,900원 ÷ 10개 = 1개당 1,290원",
+   "hearts": 5,
+   "pick": "순살 돈까스 10개가 12,900원(개당 1,290원)에 30일 최저가이고, 리뷰 1,800개 이상에 무료배송",
+   "deadline_text": "12/14 00:00 마감",
+   "expires_at": "2026-12-14T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/hzQCiMW2",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-13T17:00:13+09:00",
+   "image": "",
+   "checked_at": "2026-12-13T07:03:38+09:00",
+   "lowest_30d": true,
    "discount": "",
    "today_deal": true,
    "price_from": false
