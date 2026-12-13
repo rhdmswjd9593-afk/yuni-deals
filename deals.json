@@ -1,6 +1,6 @@
 {
- "version": "20261213130014",
- "updated_at": "2026-12-13T13:00:14+09:00",
+ "version": "20261213130514",
+ "updated_at": "2026-12-13T13:05:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -210,6 +210,29 @@
    "discount": "29%",
    "today_deal": false,
    "price_from": false
+  },
+  {
+   "id": 75,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "애슐리 크런치즈엣지 피자 3종 세트",
+   "option": "3판 · 1세트",
+   "price": 22790,
+   "shipping": "무료배송",
+   "unit_price": "1판 약 7,597원부터 (22,790÷3)",
+   "hearts": 4,
+   "pick": "애슐리 피자 3판 세트가 34% 할인된 22,790원, 30일 최저가",
+   "deadline_text": "12/14 00:00 마감",
+   "expires_at": "2026-12-14T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/hOjjj4ma",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-13T13:05:13+09:00",
+   "image": "",
+   "checked_at": "2026-12-13T10:04:07+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
+   "price_from": true
   }
  ]
 }
