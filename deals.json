@@ -1,6 +1,6 @@
 {
- "version": "20261214180013",
- "updated_at": "2026-12-14T18:00:13+09:00",
+ "version": "20261214180512",
+ "updated_at": "2026-12-14T18:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -417,6 +417,29 @@
    "discount": "",
    "today_deal": true,
    "price_from": false
+  },
+  {
+   "id": 113,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "맥콜",
+   "option": "250ml · 30개",
+   "price": 12060,
+   "shipping": "무료배송",
+   "unit_price": "1캔 약 402원부터 (12,060원 ÷ 30캔)",
+   "hearts": 3,
+   "pick": "30일 최저가, 맥콜 30캔 12,060원, 평점 4.8",
+   "deadline_text": "12/15 00:00 마감",
+   "expires_at": "2026-12-15T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/ZdRjU5Pn",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-14T18:05:11+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/OGZkZDc0/QUo1UHNuTlBGTnljcytGdllkdnNOK1J0VDltVDByWm1EQ3ZCODIwbndabVQ.png",
+   "checked_at": "2026-12-14T09:07:52+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
+   "price_from": true
   }
  ]
 }
