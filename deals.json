@@ -1,6 +1,6 @@
 {
- "version": "20261214150512",
- "updated_at": "2026-12-14T15:05:12+09:00",
+ "version": "20261214160013",
+ "updated_at": "2026-12-14T16:00:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -302,6 +302,29 @@
    "discount": "",
    "today_deal": false,
    "price_from": true
+  },
+  {
+   "id": 100,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "고궁 통참깨 참기름",
+   "option": "350ml · 2병",
+   "price": 10600,
+   "shipping": "무료배송",
+   "unit_price": "1병 5,300원 · 100ml당 약 1,514원",
+   "hearts": 5,
+   "pick": "오늘특가 선착순특가에 30일 최저가, 참기름 350ml 2병 10,600원(64% 할인)",
+   "deadline_text": "12/15 00:00 마감",
+   "expires_at": "2026-12-15T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/PNPYd8e",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-14T16:00:13+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-07-10/f77cb74a-8caa-4417-8e94-f8611c69af23.png",
+   "checked_at": "2026-12-14T09:07:52+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": true,
+   "price_from": false
   }
  ]
 }
