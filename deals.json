@@ -1,6 +1,6 @@
 {
- "version": "20261214100013",
- "updated_at": "2026-12-14T10:00:13+09:00",
+ "version": "20261214100511",
+ "updated_at": "2026-12-14T10:05:11+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -48,6 +48,29 @@
    "lowest_30d": false,
    "discount": "44%",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 105,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "수입산 냉동 대패삼겹살",
+   "option": "2kg · 1개",
+   "price": 15800,
+   "shipping": "무료배송",
+   "unit_price": "100g당 790원 (15,800원 ÷ 2,000g)",
+   "hearts": 4,
+   "pick": "오늘특가 선착순특가, 냉동 대패삼겹살 2kg 15,800원으로 집밥용으로 좋음",
+   "deadline_text": "12/15 00:00 마감",
+   "expires_at": "2026-12-15T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/FRgFOqA7",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-14T10:05:11+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/NjcxMGE2/WkU5K1MyS2hWKzd4TGhrWWZrc00wdHJOZVVvV1RqL04rUkUxUjZ0Nnp4UT0.png",
+   "checked_at": "2026-12-14T09:07:52+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
