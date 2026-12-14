@@ -1,6 +1,6 @@
 {
- "version": "20261214150013",
- "updated_at": "2026-12-14T15:00:13+09:00",
+ "version": "20261214150512",
+ "updated_at": "2026-12-14T15:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -279,6 +279,29 @@
    "discount": "",
    "today_deal": true,
    "price_from": false
+  },
+  {
+   "id": 110,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "바리스타룰스 원데이 무라벨 저당라떼",
+   "option": "350ml · 20개",
+   "price": 16600,
+   "shipping": "무료배송",
+   "unit_price": "1개 약 830원부터 (16,600원 ÷ 20개)",
+   "hearts": 4,
+   "pick": "30일 최저가, 바리스타룰스 저당라떼 20개 16,600원, 리뷰 5,600개",
+   "deadline_text": "12/15 00:00 마감",
+   "expires_at": "2026-12-15T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/x0Nxm5Ih",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-14T15:05:12+09:00",
+   "image": "https://shopping.toss.im/live/temp/2025-06-16/407c2c59-92c4-4f5d-ac34-706e574eca7d.jpeg",
+   "checked_at": "2026-12-14T09:07:52+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
+   "price_from": true
   }
  ]
 }
