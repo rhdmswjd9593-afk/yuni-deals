@@ -1,6 +1,6 @@
 {
- "version": "20261214140014",
- "updated_at": "2026-12-14T14:00:14+09:00",
+ "version": "20261214140512",
+ "updated_at": "2026-12-14T14:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -233,6 +233,29 @@
    "discount": "57%",
    "today_deal": false,
    "price_from": false
+  },
+  {
+   "id": 109,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "할리스 시그니처 아메리카노 미니 다크",
+   "option": "0.9g · 100개입 × 2개",
+   "price": 17000,
+   "shipping": "무료배송",
+   "unit_price": "1개 약 85원부터 (17,000원 ÷ 200개)",
+   "hearts": 4,
+   "pick": "30일 최저가, 할리스 아메리카노 스틱 200개 17,000원(68% 할인, 개당 85원)",
+   "deadline_text": "12/15 00:00 마감",
+   "expires_at": "2026-12-15T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/3dKQL5ff",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-14T14:05:12+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/MTUzMDRl/QUtuL1VLL1Y2cS9XZXBVMzJ1L0YxSzJGZWtxbEZmdDFXUHFGci9hbFZGQ3A.png",
+   "checked_at": "2026-12-14T09:07:52+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
+   "price_from": true
   }
  ]
 }
