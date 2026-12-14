@@ -1,6 +1,6 @@
 {
- "version": "20261214160513",
- "updated_at": "2026-12-14T16:05:13+09:00",
+ "version": "20261214170014",
+ "updated_at": "2026-12-14T17:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -348,6 +348,29 @@
    "discount": "",
    "today_deal": false,
    "price_from": true
+  },
+  {
+   "id": 101,
+   "platform": "toss",
+   "category": "생활용품",
+   "title": "메르헨트 차량용 고체탈취제 프레쉬 린넨",
+   "option": "250g · 2개",
+   "price": 11110,
+   "shipping": "무료배송",
+   "unit_price": "1개 5,555원",
+   "hearts": 4,
+   "pick": "오늘특가 선착순특가에 30일 최저가, 차량용 탈취제 2개 11,110원(72% 할인)",
+   "deadline_text": "12/15 00:00 마감",
+   "expires_at": "2026-12-15T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/5WwyAxM2",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-14T17:00:14+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-07-16/a2b7b7f4-f0de-4a05-8766-cf1d6ba14bc0.jpeg",
+   "checked_at": "2026-12-14T09:07:52+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": true,
+   "price_from": false
   }
  ]
 }
