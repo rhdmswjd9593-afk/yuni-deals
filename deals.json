@@ -1,6 +1,6 @@
 {
- "version": "20261214190512",
- "updated_at": "2026-12-14T19:05:12+09:00",
+ "version": "20261214200015",
+ "updated_at": "2026-12-14T20:00:15+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -486,6 +486,29 @@
    "discount": "",
    "today_deal": false,
    "price_from": true
+  },
+  {
+   "id": 104,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "고기중독 칼집 통갈매기살",
+   "option": "500g · 2팩",
+   "price": 12960,
+   "shipping": "무료배송",
+   "unit_price": "100g당 1,296원 (12,960원 ÷ 1,000g)",
+   "hearts": 4,
+   "pick": "오늘특가 선착순특가, 통갈매기살 1kg 12,960원(69% 할인), 리뷰 5,700개",
+   "deadline_text": "12/15 00:00 마감",
+   "expires_at": "2026-12-15T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/3nIkNjt6",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-14T20:00:14+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/ZTM5MDZj/WThzTXRDM3QyMkdhTGVPZTFQUXN3Mk9TbXl3dVR1UzVHV2xUeDVTMHJGUT0.png",
+   "checked_at": "2026-12-14T09:07:52+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
+   "price_from": false
   }
  ]
 }
