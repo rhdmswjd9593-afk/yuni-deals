@@ -1,6 +1,6 @@
 {
- "version": "20261214200015",
- "updated_at": "2026-12-14T20:00:15+09:00",
+ "version": "20261214200514",
+ "updated_at": "2026-12-14T20:05:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -509,6 +509,29 @@
    "discount": "",
    "today_deal": true,
    "price_from": false
+  },
+  {
+   "id": 115,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "교동 황태해장국",
+   "option": "500g · 3팩",
+   "price": 9000,
+   "shipping": "무료배송",
+   "unit_price": "1팩 약 3,000원부터 (9,000원 ÷ 3팩)",
+   "hearts": 3,
+   "pick": "30일 최저가, 교동 황태해장국 3팩 9,000원(45% 할인)",
+   "deadline_text": "12/15 00:00 마감",
+   "expires_at": "2026-12-15T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/t2jTTPvq",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-14T20:05:14+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/YTZlYTEy/R1pkbmwrMjNyN2RsbjlXUDFJeC9tUWNaQVhrZUtVd3BlS2V3cDZMU3Evdz0.png",
+   "checked_at": "2026-12-14T09:07:52+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
+   "price_from": true
   }
  ]
 }
