@@ -1,6 +1,6 @@
 {
- "version": "20261214130512",
- "updated_at": "2026-12-14T13:05:12+09:00",
+ "version": "20261214140014",
+ "updated_at": "2026-12-14T14:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -210,6 +210,29 @@
    "discount": "",
    "today_deal": false,
    "price_from": true
+  },
+  {
+   "id": 94,
+   "platform": "coupang",
+   "category": "주방·세탁",
+   "title": "홈스타 핑크파워 욕실 찌든때 클리너 750ml 2개",
+   "option": "750ml · 2개",
+   "price": 12490,
+   "shipping": "로켓배송",
+   "unit_price": "1개당 약 6,245원 (12,490원 ÷ 2)",
+   "hearts": 4,
+   "pick": "쿠팡 골드박스, 홈스타 욕실 세정제 2개 9,300원(57%↓)",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-15T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jsGyA9L8BE",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-14T14:00:14+09:00",
+   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/259610319417673-0c82f803-0be8-4422-af2a-de9110469104.jpg",
+   "checked_at": "2026-12-14T08:50:06+09:00",
+   "lowest_30d": false,
+   "discount": "57%",
+   "today_deal": false,
+   "price_from": false
   }
  ]
 }
