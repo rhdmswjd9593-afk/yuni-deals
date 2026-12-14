@@ -1,6 +1,6 @@
 {
- "version": "20261214180512",
- "updated_at": "2026-12-14T18:05:12+09:00",
+ "version": "20261214190015",
+ "updated_at": "2026-12-14T19:00:15+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -440,6 +440,29 @@
    "discount": "",
    "today_deal": false,
    "price_from": true
+  },
+  {
+   "id": 103,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "산들내음 산림방사 유정란 난각번호 1번",
+   "option": "60구 · 1박스",
+   "price": 21684,
+   "shipping": "무료배송",
+   "unit_price": "1구 약 361원 (21,684원 ÷ 60구)",
+   "hearts": 5,
+   "pick": "오늘특가 선착순특가, 난각번호 1번 유정란 60구 21,684원(61% 할인), 리뷰 4천 개",
+   "deadline_text": "12/15 00:00 마감",
+   "expires_at": "2026-12-15T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/zARBLId5",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-14T19:00:14+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/MDc5ODhh/QVBBY01NMEE0YksydGdiYnB4TjlZSmJNWTRkTkU0S2VjSkJQV0dkQkxOZmw.png",
+   "checked_at": "2026-12-14T09:07:52+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
+   "price_from": false
   }
  ]
 }
