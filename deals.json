@@ -1,6 +1,6 @@
 {
- "version": "20261215150012",
- "updated_at": "2026-12-15T15:00:12+09:00",
+ "version": "20261215150512",
+ "updated_at": "2026-12-15T15:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -301,6 +301,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 137,
+   "platform": "coupang",
+   "category": "뷰티·위생",
+   "title": "켄트 오리지널 초극세모 칫솔 6개입",
+   "option": "6개입 · 1세트",
+   "price": 19200,
+   "shipping": "로켓배송",
+   "unit_price": "1개당 3,200원 (쿠팡 표기)",
+   "hearts": 3,
+   "pick": "쿠팡 골드박스, 켄트 초극세모 칫솔 6개입 17,850원으로 30% 할인",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-16T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/juby7Pa6j6",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-15T15:05:11+09:00",
+   "image": "",
+   "checked_at": "2026-12-15T06:19:33+09:00",
+   "lowest_30d": false,
+   "discount": "30%",
+   "today_deal": false,
    "price_from": false
   }
  ]
