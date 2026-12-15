@@ -1,6 +1,6 @@
 {
- "version": "20261215150512",
- "updated_at": "2026-12-15T15:05:12+09:00",
+ "version": "20261215160016",
+ "updated_at": "2026-12-15T16:00:16+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -324,6 +324,29 @@
    "lowest_30d": false,
    "discount": "30%",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 118,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "허만두 잎새만두 고기 1.4kg + 김치 1.4kg",
+   "option": "1.4kg × 2봉 · 1세트",
+   "price": 11800,
+   "shipping": "무료배송",
+   "unit_price": "100g당 약 421원 (11,800원 ÷ 2.8kg)",
+   "hearts": 5,
+   "pick": "오늘특가 선착순특가, 허만두 고기·김치 2.8kg 11,800원으로 반값, 리뷰 1만 개",
+   "deadline_text": "12/16 00:00 마감",
+   "expires_at": "2026-12-16T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/FwqMVDJx",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-15T16:00:16+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/MThmNTll/QUxOaHNZd1p6Snl4NUxFalBQV2d5MFZTa3FXc3lsRjhVeDJ5MnZRdElWR1Q.png",
+   "checked_at": "2026-12-15T06:19:33+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
