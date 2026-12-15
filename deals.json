@@ -1,6 +1,6 @@
 {
- "version": "20261215170513",
- "updated_at": "2026-12-15T17:05:13+09:00",
+ "version": "20261215180015",
+ "updated_at": "2026-12-15T18:00:15+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -416,6 +416,29 @@
    "lowest_30d": false,
    "discount": "45%",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 121,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "오즈랜드 두부과자 40g 12개",
+   "option": "40g × 12개",
+   "price": 7600,
+   "shipping": "무료배송",
+   "unit_price": "1봉 약 633원 (7,600원 ÷ 12봉)",
+   "hearts": 4,
+   "pick": "오늘특가 선착순특가, 두부과자 12봉 7,600원으로 68% 할인이고 30일 최저가",
+   "deadline_text": "12/16 00:00 마감",
+   "expires_at": "2026-12-16T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/39SxA1BB",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-15T18:00:15+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-10-16/15da9d6a-4f01-48df-8cff-b4c84a8779e0.jpeg",
+   "checked_at": "2026-12-15T06:19:33+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
