@@ -1,6 +1,6 @@
 {
- "version": "20261215140512",
- "updated_at": "2026-12-15T14:05:12+09:00",
+ "version": "20261215150012",
+ "updated_at": "2026-12-15T15:00:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -276,6 +276,29 @@
    "image": "https://shopping.toss.im/live/temp/2026-10-01/204e74dd-123d-45e4-83be-7936a2b63a03.png",
    "checked_at": "2026-12-15T06:19:33+09:00",
    "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 116,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "스파클 생수 무라벨 500ml 80개",
+   "option": "500ml · 80개",
+   "price": 11900,
+   "shipping": "무료배송",
+   "unit_price": "1병 약 149원 (11,900원 ÷ 80병)",
+   "hearts": 5,
+   "pick": "오늘특가 선착순특가, 스파클 생수 80병 11,900원으로 반값이고 30일 최저가, 리뷰 7천 개 넘음",
+   "deadline_text": "12/16 00:00 마감",
+   "expires_at": "2026-12-16T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/txrc8Plv",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-15T15:00:12+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-03-09/1ca62748-4d8c-4131-a992-6f968acf7829.jpeg",
+   "checked_at": "2026-12-15T06:19:33+09:00",
+   "lowest_30d": true,
    "discount": "",
    "today_deal": true,
    "price_from": false
