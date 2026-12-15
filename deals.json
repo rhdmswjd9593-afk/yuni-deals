@@ -1,6 +1,6 @@
 {
- "version": "20261215120514",
- "updated_at": "2026-12-15T12:05:14+09:00",
+ "version": "20261215130012",
+ "updated_at": "2026-12-15T13:00:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -187,6 +187,29 @@
    "discount": "",
    "today_deal": false,
    "price_from": true
+  },
+  {
+   "id": 133,
+   "platform": "coupang",
+   "category": "주방·세탁",
+   "title": "리큐 진한겔 하이브리드 드럼세탁기용 액상세제",
+   "option": "",
+   "price": 8570,
+   "shipping": "로켓배송",
+   "unit_price": "100ml당 204원 (쿠팡 표기)",
+   "hearts": 4,
+   "pick": "쿠팡 골드박스, 리큐 진한겔 드럼세탁기용 세제 11,520원으로 67% 할인",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-16T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/juaGlIUMzk",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-15T13:00:12+09:00",
+   "image": "",
+   "checked_at": "2026-12-15T06:19:33+09:00",
+   "lowest_30d": false,
+   "discount": "67%",
+   "today_deal": false,
+   "price_from": false
   }
  ]
 }
