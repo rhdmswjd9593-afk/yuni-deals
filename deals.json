@@ -1,6 +1,6 @@
 {
- "version": "20261215160016",
- "updated_at": "2026-12-15T16:00:16+09:00",
+ "version": "20261215160512",
+ "updated_at": "2026-12-15T16:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -348,6 +348,29 @@
    "discount": "",
    "today_deal": true,
    "price_from": false
+  },
+  {
+   "id": 139,
+   "platform": "toss",
+   "category": "MZ뷰티",
+   "title": "엘레강스 진주 이어링 1쌍",
+   "option": "1쌍 · 1개",
+   "price": 1950,
+   "shipping": "무료배송",
+   "unit_price": "",
+   "hearts": 2,
+   "pick": "진주 이어링 최대 할인 시 1,950원부터로 92% 할인이고 30일 최저가, 가볍게 사기 좋음",
+   "deadline_text": "12/16 00:00 마감",
+   "expires_at": "2026-12-16T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/h0MW0M4f",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-15T16:05:12+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-11-06/ad235562-1c48-4d65-8eca-9ee04b84c8b4.jpeg",
+   "checked_at": "2026-12-15T06:19:33+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
+   "price_from": true
   }
  ]
 }
