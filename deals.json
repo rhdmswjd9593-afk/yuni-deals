@@ -1,6 +1,6 @@
 {
- "version": "20261215190514",
- "updated_at": "2026-12-15T19:05:14+09:00",
+ "version": "20261215200016",
+ "updated_at": "2026-12-15T20:00:16+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -509,6 +509,29 @@
    "discount": "35%",
    "today_deal": false,
    "price_from": false
+  },
+  {
+   "id": 132,
+   "platform": "toss",
+   "category": "주방·세탁",
+   "title": "유한락스 곰팡이제거제 600ml 4개",
+   "option": "600ml × 4개",
+   "price": 9900,
+   "shipping": "무료배송",
+   "unit_price": "1개 약 2,475원부터 · 100ml당 약 413원부터",
+   "hearts": 4,
+   "pick": "유한락스 곰팡이제거제 4개 최대 할인 시 9,900원부터로 58% 할인이고 30일 최저가",
+   "deadline_text": "12/16 00:00 마감",
+   "expires_at": "2026-12-16T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/HXBB75nb",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-15T20:00:16+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-11-17/1123d1f4-9677-4b73-bd7d-30c66e91d815.png",
+   "checked_at": "2026-12-15T06:19:33+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
+   "price_from": true
   }
  ]
 }
