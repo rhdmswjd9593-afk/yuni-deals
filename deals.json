@@ -1,6 +1,6 @@
 {
- "version": "20261215090014",
- "updated_at": "2026-12-15T09:00:14+09:00",
+ "version": "20261215090511",
+ "updated_at": "2026-12-15T09:05:11+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -26,6 +26,29 @@
    "discount": "",
    "today_deal": true,
    "price_from": false
+  },
+  {
+   "id": 138,
+   "platform": "toss",
+   "category": "MZ뷰티",
+   "title": "롱래쉬 컬링 고정 빗 뷰러세트 2개",
+   "option": "2개",
+   "price": 2250,
+   "shipping": "무료배송",
+   "unit_price": "1개 약 1,125원부터 (2,250원 ÷ 2개)",
+   "hearts": 2,
+   "pick": "고정 빗 뷰러 2개 최대 할인 시 2,250원부터로 92% 할인이고 30일 최저가",
+   "deadline_text": "12/16 00:00 마감",
+   "expires_at": "2026-12-16T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/fRsyK8Kd",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-15T09:05:11+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/M2JjYTRh/TlRrZE04dE4wN1JrdStaTm1uUEJ0T3pPSE11blp0T1VNeGx4ejNEb2psdz0.png",
+   "checked_at": "2026-12-15T06:19:33+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
+   "price_from": true
   }
  ]
 }
