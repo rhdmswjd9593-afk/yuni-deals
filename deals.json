@@ -1,6 +1,6 @@
 {
- "version": "20261215160512",
- "updated_at": "2026-12-15T16:05:12+09:00",
+ "version": "20261215170014",
+ "updated_at": "2026-12-15T17:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -371,6 +371,29 @@
    "discount": "",
    "today_deal": false,
    "price_from": true
+  },
+  {
+   "id": 119,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "청우 초코파이 찰떡 860g 1박스",
+   "option": "860g · 40봉",
+   "price": 7900,
+   "shipping": "무료배송",
+   "unit_price": "1봉 약 198원 (7,900원 ÷ 40봉)",
+   "hearts": 5,
+   "pick": "오늘특가 선착순특가, 초코파이 찰떡 40봉 7,900원으로 60% 할인이고 30일 최저가",
+   "deadline_text": "12/16 00:00 마감",
+   "expires_at": "2026-12-16T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/Tu3CfkYy",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-15T17:00:14+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/NmMxYzc5/VjhFcUg5WTVxWFM2dEJITlZwNnBhVmN3Q3EwTldpUzErbUFjUEFMRGQ0WT0.png",
+   "checked_at": "2026-12-15T06:19:33+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": true,
+   "price_from": false
   }
  ]
 }
