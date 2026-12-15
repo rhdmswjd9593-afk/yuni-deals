@@ -1,6 +1,6 @@
 {
- "version": "20261215130513",
- "updated_at": "2026-12-15T13:05:13+09:00",
+ "version": "20261215140012",
+ "updated_at": "2026-12-15T14:00:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -233,6 +233,29 @@
    "discount": "",
    "today_deal": true,
    "price_from": false
+  },
+  {
+   "id": 129,
+   "platform": "toss",
+   "category": "생활용품",
+   "title": "생활공작소 페이셜티슈 에센셜 250매 12팩",
+   "option": "250매 · 12팩",
+   "price": 15900,
+   "shipping": "무료배송",
+   "unit_price": "1팩 약 1,325원부터 (15,900원 ÷ 12팩)",
+   "hearts": 4,
+   "pick": "생활공작소 각티슈 250매 12팩 최대 할인 시 15,900원부터로 반값이고 30일 최저가",
+   "deadline_text": "12/16 00:00 마감",
+   "expires_at": "2026-12-16T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/bfmBlGP8",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-15T14:00:12+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-12-13/1c9d2130-0c55-40fb-867e-3d321e350ab4.jpeg",
+   "checked_at": "2026-12-15T06:19:33+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
+   "price_from": true
   }
  ]
 }
