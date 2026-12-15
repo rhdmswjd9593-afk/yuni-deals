@@ -1,6 +1,6 @@
 {
- "version": "20261215180513",
- "updated_at": "2026-12-15T18:05:13+09:00",
+ "version": "20261215190012",
+ "updated_at": "2026-12-15T19:00:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -462,6 +462,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 125,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "옥돌김치 333 프리미엄 총각김치 4kg",
+   "option": "4kg · 1개",
+   "price": 21410,
+   "shipping": "무료배송",
+   "unit_price": "1kg당 약 5,353원",
+   "hearts": 4,
+   "pick": "선착순특가, 총각김치 4kg 21,410원으로 52% 할인이고 30일 최저가, 리뷰 3천7백 개",
+   "deadline_text": "12/16 00:00 마감",
+   "expires_at": "2026-12-16T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/HExShoL3",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-15T19:00:12+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/MTU5ZjFi/QU14bU1WcTBjeVRCa3gzdUdaZWJHVWYrUmhWbzF2UnlXLy9DQU9ZSW04KzE.png",
+   "checked_at": "2026-12-15T06:19:33+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
    "price_from": false
   }
  ]
