@@ -1,6 +1,6 @@
 {
- "version": "20261215110513",
- "updated_at": "2026-12-15T11:05:13+09:00",
+ "version": "20261215120014",
+ "updated_at": "2026-12-15T12:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -141,6 +141,29 @@
    "discount": "",
    "today_deal": false,
    "price_from": true
+  },
+  {
+   "id": 128,
+   "platform": "toss",
+   "category": "생활용품",
+   "title": "스마트폰 터치 방한 보온장갑 네오프렌",
+   "option": "그레이 · L · 1개",
+   "price": 4960,
+   "shipping": "무료배송",
+   "unit_price": "",
+   "hearts": 3,
+   "pick": "선착순특가, 스마트폰 터치 방한장갑 4,960원으로 66% 할인이고 30일 최저가, 겨울 필수품",
+   "deadline_text": "12/16 00:00 마감",
+   "expires_at": "2026-12-16T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/9GByNgg6",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-15T12:00:14+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/OTUzMGY2/Y1p1UE0rSGhISDZQeG5EOGh6SG5ncjRZdy80OEF3ZmhlbDdibmlHOHY0TT0.png",
+   "checked_at": "2026-12-15T06:19:33+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
+   "price_from": false
   }
  ]
 }
