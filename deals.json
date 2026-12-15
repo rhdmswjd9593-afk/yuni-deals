@@ -1,6 +1,6 @@
 {
- "version": "20261215120014",
- "updated_at": "2026-12-15T12:00:14+09:00",
+ "version": "20261215120514",
+ "updated_at": "2026-12-15T12:05:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -164,6 +164,29 @@
    "discount": "",
    "today_deal": false,
    "price_from": false
+  },
+  {
+   "id": 126,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "알참참 1+ 등급란 특란 20구 3판",
+   "option": "20구 × 3판",
+   "price": 16900,
+   "shipping": "무료배송",
+   "unit_price": "1판 약 5,634원부터 (화면 표기)",
+   "hearts": 4,
+   "pick": "1+ 등급 특란 60구 최대 할인 시 16,900원부터로 30일 최저가, 리뷰 1천 개 넘음",
+   "deadline_text": "12/16 00:00 마감",
+   "expires_at": "2026-12-16T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/BREJt405",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-15T12:05:13+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/Mjk1YWQx/QUpscHNldklVMDhNTjZuRDR5Y3R5cUZLdGZLRHd2RHlsK1pVdDM3dFZDZmU.png",
+   "checked_at": "2026-12-15T06:19:33+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
+   "price_from": true
   }
  ]
 }
