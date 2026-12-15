@@ -1,6 +1,6 @@
 {
- "version": "20261215130012",
- "updated_at": "2026-12-15T13:00:12+09:00",
+ "version": "20261215130513",
+ "updated_at": "2026-12-15T13:05:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -209,6 +209,29 @@
    "lowest_30d": false,
    "discount": "67%",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 123,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "꿀이구마 맛병아리콩 20g 40봉",
+   "option": "20g × 20개입 × 2개",
+   "price": 11900,
+   "shipping": "무료배송",
+   "unit_price": "100g당 1,488원 (화면 표기) · 1봉 약 298원",
+   "hearts": 4,
+   "pick": "오늘특가 선착순특가, 꿀고구마 맛 병아리콩 40봉 11,900원이고 30일 최저가, 평점 4.8",
+   "deadline_text": "12/16 00:00 마감",
+   "expires_at": "2026-12-16T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/PRD39k",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-15T13:05:13+09:00",
+   "image": "https://shopping.toss.im/fc9/live/product/848052255/fc930015-b552-453e-999d-d2e266011bac.jpg",
+   "checked_at": "2026-12-15T06:19:33+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
