@@ -1,6 +1,6 @@
 {
- "version": "20261216180016",
- "updated_at": "2026-12-16T18:00:16+09:00",
+ "version": "20261216180512",
+ "updated_at": "2026-12-16T18:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -462,6 +462,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 159,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "가람상점 완숙 찰토마토 못난이 주스용 2.5kg",
+   "option": "랜덤과 · 2.5kg · 1개",
+   "price": 3950,
+   "shipping": "무료배송",
+   "unit_price": "3,950원 ÷ 2,500g = 100g당 약 158원",
+   "hearts": 5,
+   "pick": "완숙 찰토마토 2.5kg 3,950원(80% 할인)에 30일 최저가, 리뷰 630개 평점 4.4",
+   "deadline_text": "12/17 00:00 마감",
+   "expires_at": "2026-12-17T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/7FK8wja4",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-16T18:05:12+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/M2QwNWIy/VkptSmpsNlRxU2JFM3BHa1d3cWZkU05aTmt5K29YWmUxRG92VnVSN3ZTYz0.png",
+   "checked_at": "2026-12-16T06:31:09+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
    "price_from": false
   }
  ]
