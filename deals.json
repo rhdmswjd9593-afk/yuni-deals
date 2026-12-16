@@ -1,6 +1,6 @@
 {
- "version": "20261216090015",
- "updated_at": "2026-12-16T09:00:15+09:00",
+ "version": "20261216090606",
+ "updated_at": "2026-12-16T09:06:06+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -25,6 +25,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 155,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "귤탐 당도선별 11Brix 감귤 2kg 로열과",
+   "option": "2kg · 로열과",
+   "price": 11740,
+   "shipping": "로켓프레시",
+   "unit_price": "100g당 587원(쿠팡 표시)",
+   "hearts": 3,
+   "pick": "쿠팡 로켓프레시 43% 할인, 제철 당도선별 감귤 2kg이 11,740원",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-17T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jvQtBe0OfQ",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-16T09:06:06+09:00",
+   "image": "",
+   "checked_at": "2026-12-16T06:19:25+09:00",
+   "lowest_30d": false,
+   "discount": "43%",
+   "today_deal": false,
    "price_from": false
   }
  ]
