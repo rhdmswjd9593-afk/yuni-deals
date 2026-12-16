@@ -1,6 +1,6 @@
 {
- "version": "20261216100513",
- "updated_at": "2026-12-16T10:05:13+09:00",
+ "version": "20261216110017",
+ "updated_at": "2026-12-16T11:00:17+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -117,6 +117,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 151,
+   "platform": "coupang",
+   "category": "육아",
+   "title": "에디슨 아동용 입체 스텐 교정젓가락 2종 세트",
+   "option": "2종 · 1세트",
+   "price": 10800,
+   "shipping": "로켓배송",
+   "unit_price": "",
+   "hearts": 3,
+   "pick": "쿠팡 골드박스 65% 할인, 아이용 교정젓가락 2종 세트가 8,490원",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-17T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jvPJRn54DY",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-16T11:00:16+09:00",
+   "image": "",
+   "checked_at": "2026-12-16T06:19:25+09:00",
+   "lowest_30d": false,
+   "discount": "65%",
+   "today_deal": false,
    "price_from": false
   }
  ]
