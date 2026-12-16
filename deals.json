@@ -1,6 +1,6 @@
 {
- "version": "20261216090606",
- "updated_at": "2026-12-16T09:06:06+09:00",
+ "version": "20261216091012",
+ "updated_at": "2026-12-16T09:10:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -47,6 +47,29 @@
    "checked_at": "2026-12-16T06:19:25+09:00",
    "lowest_30d": false,
    "discount": "43%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 156,
+   "platform": "toss",
+   "category": "뷰티·위생",
+   "title": "끈끈이 귀이개 100개입",
+   "option": "100개입 · 1세트",
+   "price": 5237,
+   "shipping": "무료배송",
+   "unit_price": "5,237원 ÷ 100개 = 1개 약 52원",
+   "hearts": 5,
+   "pick": "토스 최저가보장 표시에 30일 최저가, 끈끈이 귀이개 100개 5,237원(67% 할인), 리뷰 544개",
+   "deadline_text": "12/17 00:00 마감",
+   "expires_at": "2026-12-17T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/9F7Z9nZC",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-16T09:10:12+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-03-13/b2bd3b25-be3a-4c4e-8dda-d4ded92408bc.jpeg",
+   "checked_at": "2026-12-16T06:31:09+09:00",
+   "lowest_30d": true,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
