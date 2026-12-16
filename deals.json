@@ -1,6 +1,6 @@
 {
- "version": "20261216160020",
- "updated_at": "2026-12-16T16:00:20+09:00",
+ "version": "20261216160511",
+ "updated_at": "2026-12-16T16:05:11+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -370,6 +370,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 157,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "여수돌산 갓김치 3kg",
+   "option": "3kg · 1박스",
+   "price": 6450,
+   "shipping": "무료배송",
+   "unit_price": "6,450원 ÷ 3,000g = 100g당 약 215원",
+   "hearts": 5,
+   "pick": "여수 돌산 갓김치 3kg 6,450원(71% 할인), 리뷰 2,386개 평점 4.3",
+   "deadline_text": "12/17 00:00 마감",
+   "expires_at": "2026-12-17T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/1yr99Px",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-16T16:05:11+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-05-19/33eb74a6-3160-4de1-aba0-2c96d098f6b1.png",
+   "checked_at": "2026-12-16T06:31:09+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": false,
    "price_from": false
   }
  ]
