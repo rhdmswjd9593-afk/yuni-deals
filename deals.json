@@ -1,6 +1,6 @@
 {
- "version": "20261216190012",
- "updated_at": "2026-12-16T19:00:12+09:00",
+ "version": "20261216190512",
+ "updated_at": "2026-12-16T19:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -508,6 +508,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 161,
+   "platform": "toss",
+   "category": "주방·세탁",
+   "title": "오뚜기 양조식초 1.8L 6개",
+   "option": "1.8L · 6개",
+   "price": 6950,
+   "shipping": "무료배송",
+   "unit_price": "6,950원 ÷ 6병 = 1병 약 1,158원",
+   "hearts": 5,
+   "pick": "오뚜기 양조식초 1.8L×6개 6,950원에 30일 최저가, 리뷰 622개 평점 4.5",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-17T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/j3STVCG2",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-16T19:05:12+09:00",
+   "image": "https://shopping.toss.im/01e/live/product/783349077/01e038be-638f-4ec5-aeb9-a0d75466b065.png",
+   "checked_at": "2026-12-16T06:31:09+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
    "price_from": false
   }
  ]
