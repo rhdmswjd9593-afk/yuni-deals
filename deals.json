@@ -1,6 +1,6 @@
 {
- "version": "20261216170014",
- "updated_at": "2026-12-16T17:00:14+09:00",
+ "version": "20261216170511",
+ "updated_at": "2026-12-16T17:05:11+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -415,6 +415,29 @@
    "checked_at": "2026-12-16T06:19:25+09:00",
    "lowest_30d": false,
    "discount": "40%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 158,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "주스용 하우스 햇 흙당근 10kg",
+   "option": "10kg · 1박스",
+   "price": 6300,
+   "shipping": "무료배송",
+   "unit_price": "6,300원 ÷ 10kg = 1kg 약 630원 (100g당 약 63원)",
+   "hearts": 5,
+   "pick": "흙당근 10kg 6,300원(80% 할인)에 30일 최저가, 리뷰 1,539개",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-17T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/RnLPkSU2",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-16T17:05:11+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/Y2EyM2Qz/QVBITTgwellnZUU3QitWTDZldlNoS1Zyd044TVBTbGZRVkxUcERUY0pmclU.png",
+   "checked_at": "2026-12-16T06:31:09+09:00",
+   "lowest_30d": true,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
