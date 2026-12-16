@@ -1,6 +1,6 @@
 {
- "version": "20261216091012",
- "updated_at": "2026-12-16T09:10:12+09:00",
+ "version": "20261216100015",
+ "updated_at": "2026-12-16T10:00:15+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -71,6 +71,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 140,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "PAPA BUTCHER SHOP 한입 삼겹살 2kg",
+   "option": "500g · 4개",
+   "price": 16600,
+   "shipping": "무료배송",
+   "unit_price": "16,600원 ÷ 2,000g = 100g당 830원",
+   "hearts": 5,
+   "pick": "토스 선착순특가에 30일 최저가, 리뷰 7천 개가 넘는 삼겹살 2kg이 16,600원",
+   "deadline_text": "12/17 00:00 마감",
+   "expires_at": "2026-12-17T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/tBbnKyfp",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-16T10:00:15+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-03-13/cbbce3e2-deb7-45b0-96da-71b3abc716a1.jpeg",
+   "checked_at": "2026-12-16T06:19:25+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
