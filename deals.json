@@ -1,6 +1,6 @@
 {
- "version": "20261216140514",
- "updated_at": "2026-12-16T14:05:14+09:00",
+ "version": "20261216150014",
+ "updated_at": "2026-12-16T15:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -300,6 +300,29 @@
    "checked_at": "2026-12-16T06:31:09+09:00",
    "lowest_30d": true,
    "discount": "",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 154,
+   "platform": "coupang",
+   "category": "MZ뷰티",
+   "title": "코멧 하이드로콜로이드 스팟패치 원형 120개입",
+   "option": "120개입 · 1개",
+   "price": 7900,
+   "shipping": "로켓배송",
+   "unit_price": "1개입당 66원(쿠팡 표시)",
+   "hearts": 3,
+   "pick": "쿠팡 골드박스 28% 할인, 코멧 스팟패치 120개입이 6,780원",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-17T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jvQke1CD6q",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-16T15:00:14+09:00",
+   "image": "",
+   "checked_at": "2026-12-16T06:19:25+09:00",
+   "lowest_30d": false,
+   "discount": "28%",
    "today_deal": false,
    "price_from": false
   }
