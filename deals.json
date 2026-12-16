@@ -1,6 +1,6 @@
 {
- "version": "20261216190512",
- "updated_at": "2026-12-16T19:05:12+09:00",
+ "version": "20261216200013",
+ "updated_at": "2026-12-16T20:00:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -531,6 +531,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 147,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "베네틴 플랜트 프로틴 아이솔레이트 고구마맛 2kg",
+   "option": "고구마맛 · 2kg · 1개",
+   "price": 22710,
+   "shipping": "무료배송",
+   "unit_price": "22,710원 ÷ 2,000g = 100g당 약 1,136원",
+   "hearts": 3,
+   "pick": "토스 선착순특가에 30일 최저가, 평점 5.0인 식물성 단백질 쉐이크 2kg이 22,710원",
+   "deadline_text": "12/17 00:00 마감",
+   "expires_at": "2026-12-17T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/zreZiouA",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-16T20:00:13+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-11-24/322ef5b2-c966-460f-bf7b-4b740a96c169.jpeg",
+   "checked_at": "2026-12-16T06:19:25+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
