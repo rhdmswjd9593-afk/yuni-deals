@@ -1,6 +1,6 @@
 {
- "version": "20261216110017",
- "updated_at": "2026-12-16T11:00:17+09:00",
+ "version": "20261216110513",
+ "updated_at": "2026-12-16T11:05:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -139,6 +139,29 @@
    "checked_at": "2026-12-16T06:19:25+09:00",
    "lowest_30d": false,
    "discount": "65%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 149,
+   "platform": "coupang",
+   "category": "주방·세탁",
+   "title": "스카치브라이트 3M 버블버블 일회용 롤 수세미",
+   "option": "28개입",
+   "price": 7950,
+   "shipping": "로켓배송",
+   "unit_price": "1개입당 284원(쿠팡 표시)",
+   "hearts": 4,
+   "pick": "쿠팡 골드박스 59% 할인, 3M 일회용 롤 수세미 28개입이 7,990원",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-17T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jvPryJfrG0",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-16T11:05:13+09:00",
+   "image": "",
+   "checked_at": "2026-12-16T06:19:25+09:00",
+   "lowest_30d": false,
+   "discount": "59%",
    "today_deal": false,
    "price_from": false
   }
