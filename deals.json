@@ -1,6 +1,6 @@
 {
- "version": "20261216130513",
- "updated_at": "2026-12-16T13:05:13+09:00",
+ "version": "20261216140013",
+ "updated_at": "2026-12-16T14:00:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -255,6 +255,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 141,
+   "platform": "toss",
+   "category": "생활용품",
+   "title": "베라 무해력 4ZERO 클래식 3겹 화장지 60롤",
+   "option": "3겹 25m · 30롤 × 2팩",
+   "price": 15590,
+   "shipping": "무료배송",
+   "unit_price": "15,590원 ÷ 60롤 = 1롤 약 260원",
+   "hearts": 5,
+   "pick": "토스 선착순특가로 61% 할인, 리뷰 1만 2천 개가 넘는 3겹 화장지 60롤이 15,590원",
+   "deadline_text": "12/17 00:00 마감",
+   "expires_at": "2026-12-17T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/t6CGwHpq",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-16T14:00:13+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-07-14/26d21fa5-b884-434a-9fe8-f571cd72703e.jpeg",
+   "checked_at": "2026-12-16T06:19:25+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
