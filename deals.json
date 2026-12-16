@@ -1,6 +1,6 @@
 {
- "version": "20261216200013",
- "updated_at": "2026-12-16T20:00:13+09:00",
+ "version": "20261216200514",
+ "updated_at": "2026-12-16T20:05:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -554,6 +554,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 163,
+   "platform": "toss",
+   "category": "뷰티·위생",
+   "title": "아리아즈 셀프 새치염색약 자연갈색 10회분",
+   "option": "자연갈색 · 10회분 · 1개",
+   "price": 2950,
+   "shipping": "무료배송",
+   "unit_price": "2,950원 ÷ 10회 = 1회분 약 295원",
+   "hearts": 4,
+   "pick": "새치염색약 10회분 2,950원(86% 할인)에 30일 최저가, 리뷰 145개 평점 4.3",
+   "deadline_text": "12/17 00:00 마감",
+   "expires_at": "2026-12-17T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/5iWUqgc5",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-16T20:05:14+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/ZjIzODhi/QU1jeE9aeWJKck1iR09hTTVPWXpzTlBNbkVNc21jYWJNenljUEhsT2ZPWE8.png",
+   "checked_at": "2026-12-16T06:31:09+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
    "price_from": false
   }
  ]
