@@ -1,6 +1,6 @@
 {
- "version": "20261216170511",
- "updated_at": "2026-12-16T17:05:11+09:00",
+ "version": "20261216180016",
+ "updated_at": "2026-12-16T18:00:16+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -439,6 +439,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 145,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "소소락 순살 닭강정 양념+마늘간장 세트",
+   "option": "500g × 2종 · 1세트",
+   "price": 11900,
+   "shipping": "무료배송",
+   "unit_price": "11,900원 ÷ 1,000g = 100g당 1,190원",
+   "hearts": 4,
+   "pick": "토스 선착순특가로 57% 할인, 리뷰 약 1천 개인 순살 닭강정 2종 1kg이 11,900원",
+   "deadline_text": "12/17 00:00 마감",
+   "expires_at": "2026-12-17T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/PazcSbKw",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-16T18:00:16+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-09-04/a12eb1af-d104-4efb-a32b-75ce5fba8814.jpeg",
+   "checked_at": "2026-12-16T06:19:25+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
