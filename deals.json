@@ -1,6 +1,6 @@
 {
- "version": "20261216140013",
- "updated_at": "2026-12-16T14:00:13+09:00",
+ "version": "20261216140514",
+ "updated_at": "2026-12-16T14:05:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -278,6 +278,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 162,
+   "platform": "toss",
+   "category": "주방·세탁",
+   "title": "키친아트 계란찜기 1단 KA-1421S1",
+   "option": "1단 · 1개",
+   "price": 6950,
+   "shipping": "무료배송",
+   "unit_price": "",
+   "hearts": 4,
+   "pick": "키친아트 계란찜기 6,950원(82% 할인)에 30일 최저가, 리뷰 394개",
+   "deadline_text": "12/17 00:00 마감",
+   "expires_at": "2026-12-17T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/BV3F7PW3",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-16T14:05:14+09:00",
+   "image": "https://shopping.toss.im/live/temp/2024-12-20/f4301db3-2b5b-4e86-965c-2f2f9cd0577b.jpeg",
+   "checked_at": "2026-12-16T06:31:09+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
    "price_from": false
   }
  ]
