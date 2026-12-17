@@ -1,6 +1,6 @@
 {
- "version": "20261217130012",
- "updated_at": "2026-12-17T13:00:12+09:00",
+ "version": "20261217130512",
+ "updated_at": "2026-12-17T13:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -232,6 +232,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 176,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "풀무원 샘물 생수 무라벨 500ml 40개",
+   "option": "500ml · 40개",
+   "price": 6136,
+   "shipping": "무료배송",
+   "unit_price": "500ml 1병 약 153원",
+   "hearts": 5,
+   "pick": "풀무원 샘물 500ml 40개 6,136원, 30일 최저가에 리뷰 2,900개 가까이",
+   "deadline_text": "12/18 00:00 마감",
+   "expires_at": "2026-12-18T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/bDvg7o4y",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-17T13:05:12+09:00",
+   "image": "https://shopping.toss.im/live/temp/2025-04-20/c9d85db0-c752-46f7-92e2-3e40aa80dc0e.jpeg",
+   "checked_at": "2026-12-17T06:16:33+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
    "price_from": false
   }
  ]
