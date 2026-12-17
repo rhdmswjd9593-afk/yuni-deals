@@ -1,6 +1,6 @@
 {
- "version": "20261217090014",
- "updated_at": "2026-12-17T09:00:14+09:00",
+ "version": "20261217090514",
+ "updated_at": "2026-12-17T09:05:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -25,6 +25,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 182,
+   "platform": "toss",
+   "category": "생활용품",
+   "title": "아이킨 2 in 1 충전식 보풀제거기 FF-XJQ01",
+   "option": "충전식 · 1개",
+   "price": 6930,
+   "shipping": "무료배송",
+   "unit_price": "",
+   "hearts": 3,
+   "pick": "충전식 보풀제거기 6,930원, 30일 최저가, 겨울 니트 시즌 상품",
+   "deadline_text": "오늘 23:59 마감",
+   "expires_at": "2026-12-17T23:59:59+09:00",
+   "link": "https://toss.shopping/_m/5x7Uaf44",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-17T09:05:13+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/MGNiMDQ2/QUtIY2dQNFQ0M2ZBL2grY1B3TWNBOXc0NC9xRDVod2NmQmp1NDRQMXdSeDg.png",
+   "checked_at": "2026-12-17T06:16:33+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
    "price_from": false
   }
  ]
