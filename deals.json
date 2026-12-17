@@ -1,6 +1,6 @@
 {
- "version": "20261217130512",
- "updated_at": "2026-12-17T13:05:12+09:00",
+ "version": "20261217140014",
+ "updated_at": "2026-12-17T14:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -255,6 +255,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 167,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "셰프초이스 육즙가득 도톰도톰 떡갈비 2kg",
+   "option": "2kg · 1개",
+   "price": 12900,
+   "shipping": "무료배송",
+   "unit_price": "100g당 약 645원",
+   "hearts": 5,
+   "pick": "선착순특가, 정가 대비 50% 할인에 리뷰 7천 개가 넘는 떡갈비 2kg",
+   "deadline_text": "12/18 00:00 마감",
+   "expires_at": "2026-12-18T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/98faYHPh",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-17T14:00:13+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-06-23/f38ffe28-178e-40c9-aae9-4f118e14eb6c.png",
+   "checked_at": "2026-12-17T06:16:33+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
