@@ -1,6 +1,6 @@
 {
- "version": "20261217150015",
- "updated_at": "2026-12-17T15:00:15+09:00",
+ "version": "20261217150512",
+ "updated_at": "2026-12-17T15:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -324,6 +324,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 173,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "스타벅스 프리미엄 파우더커피 선물세트 머그 포함",
+   "option": "아메리카노 10개입 4박스 + 머그 1개 · 1세트",
+   "price": 15600,
+   "shipping": "무료배송",
+   "unit_price": "",
+   "hearts": 4,
+   "pick": "선착순특가 스타벅스 커피 선물세트(머그 포함) 15,600원, 정가 대비 40% 할인",
+   "deadline_text": "12/18 00:00 마감",
+   "expires_at": "2026-12-18T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/BgOXYaPr",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-17T15:05:11+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-10-13/133b9175-cb86-4a23-a84e-8cebd35b94e4.png",
+   "checked_at": "2026-12-17T06:16:33+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
