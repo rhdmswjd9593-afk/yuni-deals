@@ -1,7 +1,31 @@
 {
- "version": "20261217000001",
- "updated_at": "2026-12-17T00:00:01+09:00",
+ "version": "20261217090014",
+ "updated_at": "2026-12-17T09:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
- "items": []
+ "items": [
+  {
+   "id": 171,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "셰프초이스 제육불고기 2kg",
+   "option": "2kg · 1개",
+   "price": 14760,
+   "shipping": "무료배송",
+   "unit_price": "100g당 약 738원",
+   "hearts": 4,
+   "pick": "선착순특가 제육불고기 2kg 14,760원, 리뷰 1천 개 이상",
+   "deadline_text": "12/18 00:00 마감",
+   "expires_at": "2026-12-18T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/D3lFpikp",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-17T09:00:14+09:00",
+   "image": "https://shopping.toss.im/live/temp/2025-10-27/bf8e8958-22c7-445b-ac7a-b8adecf1abdb.jpeg",
+   "checked_at": "2026-12-17T06:16:33+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
+   "price_from": false
+  }
+ ]
 }
