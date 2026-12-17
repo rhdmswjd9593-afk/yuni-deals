@@ -1,6 +1,6 @@
 {
- "version": "20261217160518",
- "updated_at": "2026-12-17T16:05:18+09:00",
+ "version": "20261217170019",
+ "updated_at": "2026-12-17T17:00:19+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -393,6 +393,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 186,
+   "platform": "coupang",
+   "category": "주방·세탁",
+   "title": "피죤 건조기용 시그니처 시트 섬유유연제 미스틱레인",
+   "option": "건조기 시트",
+   "price": 11980,
+   "shipping": "로켓배송",
+   "unit_price": "",
+   "hearts": 3,
+   "pick": "골드박스 피죤 건조기 시트 56% 할인, 8,960원",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-18T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jxuZbxJIsK",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-17T17:00:18+09:00",
+   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/609377338660433-c6bbd4bf-0336-44bb-9acc-7be5af13bdeb.jpg",
+   "checked_at": "2026-12-17T06:16:33+09:00",
+   "lowest_30d": false,
+   "discount": "56%",
+   "today_deal": false,
    "price_from": false
   }
  ]
