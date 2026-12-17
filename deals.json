@@ -1,6 +1,6 @@
 {
- "version": "20261217140512",
- "updated_at": "2026-12-17T14:05:12+09:00",
+ "version": "20261217150015",
+ "updated_at": "2026-12-17T15:00:15+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -299,6 +299,29 @@
    "image": "https://shopping.toss.im/live/temp/2025-06-19/7702426d-1fdf-4bad-a5bc-b38d3035e5af.jpeg",
    "checked_at": "2026-12-17T06:16:33+09:00",
    "lowest_30d": false,
+   "discount": "",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 181,
+   "platform": "toss",
+   "category": "주방·세탁",
+   "title": "키친아트 라팔 뉴 스피드 전기주전자 1.5L",
+   "option": "1.5L · 1개",
+   "price": 5530,
+   "shipping": "무료배송",
+   "unit_price": "",
+   "hearts": 3,
+   "pick": "전기주전자 1.5L 5,530원, 30일 최저가에 리뷰 290개",
+   "deadline_text": "12/18 00:00 마감",
+   "expires_at": "2026-12-18T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/525bZNO2",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-17T15:00:15+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/YjkzZDZl/QU51TU9tTnNtWk9PTkdQTm1iTm1iRExCbHJKcEhobkJwdkI1REpZSHBQSnA.png",
+   "checked_at": "2026-12-17T06:16:33+09:00",
+   "lowest_30d": true,
    "discount": "",
    "today_deal": false,
    "price_from": false
