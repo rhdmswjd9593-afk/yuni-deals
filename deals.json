@@ -1,6 +1,6 @@
 {
- "version": "20261217170019",
- "updated_at": "2026-12-17T17:00:19+09:00",
+ "version": "20261217170516",
+ "updated_at": "2026-12-17T17:05:16+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -415,6 +415,29 @@
    "checked_at": "2026-12-17T06:16:33+09:00",
    "lowest_30d": false,
    "discount": "56%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 175,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "설기명가 우유백설기 45g 20개",
+   "option": "45g · 20개",
+   "price": 7118,
+   "shipping": "무료배송",
+   "unit_price": "1개 약 356원",
+   "hearts": 4,
+   "pick": "최저가보장 표시, 우유백설기 20개 7,118원, 30일 최저가",
+   "deadline_text": "12/18 00:00 마감",
+   "expires_at": "2026-12-18T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/NQI3WWOw",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-17T17:05:15+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/NzI2MjI3/VzJFa3g5eWJzdlNtMjhlV3l3OWZCVXdUZVF4NGVPRmt0TkdIZytPRW5sbz0.png",
+   "checked_at": "2026-12-17T06:16:33+09:00",
+   "lowest_30d": true,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
