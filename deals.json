@@ -1,6 +1,6 @@
 {
- "version": "20261217140014",
- "updated_at": "2026-12-17T14:00:14+09:00",
+ "version": "20261217140512",
+ "updated_at": "2026-12-17T14:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -278,6 +278,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 177,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "하나둘셋 배추 포기김치 10kg",
+   "option": "10kg · 1박스",
+   "price": 8330,
+   "shipping": "무료배송",
+   "unit_price": "1kg당 약 833원",
+   "hearts": 4,
+   "pick": "포기김치 10kg 8,330원, 정가 대비 63% 할인에 리뷰 1,400개 이상",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-18T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/BqUuLdmz",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-17T14:05:12+09:00",
+   "image": "https://shopping.toss.im/live/temp/2025-06-19/7702426d-1fdf-4bad-a5bc-b38d3035e5af.jpeg",
+   "checked_at": "2026-12-17T06:16:33+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": false,
    "price_from": false
   }
  ]
