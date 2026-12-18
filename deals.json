@@ -1,6 +1,6 @@
 {
- "version": "20261218180512",
- "updated_at": "2026-12-18T18:05:12+09:00",
+ "version": "20261218181012",
+ "updated_at": "2026-12-18T18:10:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -461,6 +461,29 @@
    "checked_at": "2026-12-18T06:12:51+09:00",
    "lowest_30d": false,
    "discount": "74%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 217,
+   "platform": "toss",
+   "category": "MZ뷰티",
+   "title": "VT 피디알엔 리들샷 에센스 30ml 2개",
+   "option": "30ml · 2개",
+   "price": 7450,
+   "shipping": "무료배송",
+   "unit_price": "1개 약 3,725원",
+   "hearts": 3,
+   "pick": "VT 리들샷 에센스 2개 7,450원, 30일 최저가",
+   "deadline_text": "12/19 00:00 마감",
+   "expires_at": "2026-12-19T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/BUnhOXHb",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-18T18:10:12+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/MDVkMmYy/VHNSb1c3TmJrNkhacEx5KzVPMXFXUmJrbTZIcEcvU2VsdVJMYVJia3RwWT0.png",
+   "checked_at": "2026-12-18T06:12:51+09:00",
+   "lowest_30d": true,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
