@@ -1,7 +1,31 @@
 {
- "version": "20261218000003",
- "updated_at": "2026-12-18T00:00:03+09:00",
+ "version": "20261218090012",
+ "updated_at": "2026-12-18T09:00:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
- "items": []
+ "items": [
+  {
+   "id": 211,
+   "platform": "toss",
+   "category": "주방·세탁",
+   "title": "자이글 블룸 인덕션 겸용 양수냄비 20cm",
+   "option": "아이보리 · 20cm · 1개",
+   "price": 15900,
+   "shipping": "무료배송",
+   "unit_price": "",
+   "hearts": 3,
+   "pick": "인덕션 겸용 양수냄비 15,900원, 30일 최저가에 73% 할인",
+   "deadline_text": "12/19 00:00 마감",
+   "expires_at": "2026-12-19T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/nWKqyJs5",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-18T09:00:12+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/YmRmYjk4/QU16bm45Mmhqb3pqd2ZmN24yWmdUR0Z6dDNjaW16a1orZDI0NmpCZytRQmM.png",
+   "checked_at": "2026-12-18T06:12:51+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
+   "price_from": false
+  }
+ ]
 }
