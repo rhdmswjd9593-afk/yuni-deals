@@ -1,6 +1,6 @@
 {
- "version": "20261218130511",
- "updated_at": "2026-12-18T13:05:11+09:00",
+ "version": "20261218140015",
+ "updated_at": "2026-12-18T14:00:15+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -254,6 +254,29 @@
    "checked_at": "2026-12-18T06:12:51+09:00",
    "lowest_30d": false,
    "discount": "68%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 214,
+   "platform": "toss",
+   "category": "뷰티·위생",
+   "title": "레이데이 주름쫙쫙 넥크림 100ml",
+   "option": "100ml · 사은품 증정 · 1개",
+   "price": 9395,
+   "shipping": "무료배송",
+   "unit_price": "",
+   "hearts": 3,
+   "pick": "최저가보장 표시, 넥크림 9,395원, 30일 최저가",
+   "deadline_text": "12/19 00:00 마감",
+   "expires_at": "2026-12-19T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/zPGdC208",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-18T14:00:15+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-05-03/047844bb-3ba7-4b6f-bfc9-be2a45c26b62.png",
+   "checked_at": "2026-12-18T06:12:51+09:00",
+   "lowest_30d": true,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
