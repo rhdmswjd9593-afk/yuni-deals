@@ -1,6 +1,6 @@
 {
- "version": "20261218091013",
- "updated_at": "2026-12-18T09:10:13+09:00",
+ "version": "20261218100015",
+ "updated_at": "2026-12-18T10:00:15+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -69,6 +69,29 @@
    "image": "https://shopping.toss.im/live/taca/ai/YTdiMWYx/QU5tWlpkdG1OR1ptbTV4Ym5INDgyWlJtekc1OFluVFo4ODZjMmx2S1FUVnY.png",
    "checked_at": "2026-12-18T06:13:33+09:00",
    "lowest_30d": false,
+   "discount": "",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 215,
+   "platform": "toss",
+   "category": "뷰티·위생",
+   "title": "케라시스 클린노트 퓨어코튼 바디워시 800ml 2개",
+   "option": "800ml · 2개",
+   "price": 4950,
+   "shipping": "무료배송",
+   "unit_price": "1개 약 2,475원",
+   "hearts": 4,
+   "pick": "바디워시 800ml 2개 4,950원, 30일 최저가, 평점 4.7",
+   "deadline_text": "12/19 00:00 마감",
+   "expires_at": "2026-12-19T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/rSprl5d9",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-18T10:00:14+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-10-19/bacecb16-3053-48b9-85f0-26d89bfba993.png",
+   "checked_at": "2026-12-18T06:12:51+09:00",
+   "lowest_30d": true,
    "discount": "",
    "today_deal": false,
    "price_from": false
