@@ -1,6 +1,6 @@
 {
- "version": "20261218110015",
- "updated_at": "2026-12-18T11:00:15+09:00",
+ "version": "20261218110512",
+ "updated_at": "2026-12-18T11:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -140,6 +140,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 200,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "농심 신라면 120g 30개입 1박스",
+   "option": "120g · 30개입 · 1박스",
+   "price": 14990,
+   "shipping": "무료배송",
+   "unit_price": "1개 약 500원",
+   "hearts": 4,
+   "pick": "신라면 30개입 14,990원, 46% 할인으로 자주 사는 상품",
+   "deadline_text": "오늘 23:59 마감",
+   "expires_at": "2026-12-18T23:59:59+09:00",
+   "link": "https://toss.shopping/_m/ZivkRqWr",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-18T11:05:12+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-08-06/cd9e1d7d-a4f9-4150-ba7a-595b10698947.jpeg",
+   "checked_at": "2026-12-18T06:12:51+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": false,
    "price_from": false
   }
  ]
