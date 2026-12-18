@@ -1,6 +1,6 @@
 {
- "version": "20261218200014",
- "updated_at": "2026-12-18T20:00:14+09:00",
+ "version": "20261218200512",
+ "updated_at": "2026-12-18T20:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -553,6 +553,29 @@
    "checked_at": "2026-12-18T06:12:51+09:00",
    "lowest_30d": false,
    "discount": "51%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 202,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "명장 김치찌개 김치찜 250g 10개",
+   "option": "250g · 10개",
+   "price": 16990,
+   "shipping": "무료배송",
+   "unit_price": "1팩 약 1,699원",
+   "hearts": 3,
+   "pick": "김치찜 10팩 16,990원, 30일 최저가, 평점 4.8",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-19T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/z4pr7apz",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-18T20:05:12+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/ZTRhZDg1/QVA2ZUZ6ZVVKaGRrRFliZzhyY1NvclFGQWRtTGNYdFhRMUpKeW90VEs2a3E.png",
+   "checked_at": "2026-12-18T06:12:51+09:00",
+   "lowest_30d": true,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
