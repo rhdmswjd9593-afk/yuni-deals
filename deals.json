@@ -1,6 +1,6 @@
 {
- "version": "20261218190514",
- "updated_at": "2026-12-18T19:05:14+09:00",
+ "version": "20261218200014",
+ "updated_at": "2026-12-18T20:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -531,6 +531,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 205,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "해남 달망 밤고구마 1kg(중상) 1박스",
+   "option": "1kg · 1박스",
+   "price": 5030,
+   "shipping": "",
+   "unit_price": "",
+   "hearts": 3,
+   "pick": "밤고구마 1kg 5,800원, 오늘의 판매자특가 51% 할인",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-19T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jy9nDpRfe8",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-18T20:00:14+09:00",
+   "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/b235/d44d300d7e1481e077aebd92bfd45a5c0d9d866a812b07851dbe70a48887.jpg",
+   "checked_at": "2026-12-18T06:12:51+09:00",
+   "lowest_30d": false,
+   "discount": "51%",
+   "today_deal": false,
    "price_from": false
   }
  ]
