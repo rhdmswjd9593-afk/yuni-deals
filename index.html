@@ -412,6 +412,8 @@ dialog::backdrop{background:rgba(10,20,14,.5)}
   [].forEach.call(document.querySelectorAll(".js-req"), function(b){
     b.addEventListener("click", function(){ $("reqMsg").textContent=""; dlg.showModal ? dlg.showModal() : dlg.setAttribute("open",""); });
   });
+  // 2026-12-18: 공지 링크(request.html → #request)로 들어오면 요청 창을 바로 열기
+  if(location.hash === "#request"){ $("reqMsg").textContent=""; dlg.showModal ? dlg.showModal() : dlg.setAttribute("open",""); }
   $("closeReq").addEventListener("click", function(){ dlg.close ? dlg.close() : dlg.removeAttribute("open"); });
   $("reqForm").addEventListener("submit", function(e){
     e.preventDefault();
