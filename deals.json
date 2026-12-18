@@ -1,6 +1,6 @@
 {
- "version": "20261218110512",
- "updated_at": "2026-12-18T11:05:12+09:00",
+ "version": "20261218120013",
+ "updated_at": "2026-12-18T12:00:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -161,6 +161,29 @@
    "image": "https://shopping.toss.im/live/temp/2026-08-06/cd9e1d7d-a4f9-4150-ba7a-595b10698947.jpeg",
    "checked_at": "2026-12-18T06:12:51+09:00",
    "lowest_30d": false,
+   "discount": "",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 218,
+   "platform": "toss",
+   "category": "MZ뷰티",
+   "title": "브이티 피디알엔 리들샷 300 50ml",
+   "option": "50ml · 1개",
+   "price": 6450,
+   "shipping": "무료배송",
+   "unit_price": "",
+   "hearts": 3,
+   "pick": "VT 리들샷 300 6,450원, 30일 최저가, 평점 4.8",
+   "deadline_text": "12/19 00:00 마감",
+   "expires_at": "2026-12-19T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/t4yQTY1d",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-18T12:00:12+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-08-14/e8045732-e224-401d-9531-5b858aa7fde4.jpeg",
+   "checked_at": "2026-12-18T06:12:51+09:00",
+   "lowest_30d": true,
    "discount": "",
    "today_deal": false,
    "price_from": false
