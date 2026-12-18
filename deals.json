@@ -1,6 +1,6 @@
 {
- "version": "20261218100515",
- "updated_at": "2026-12-18T10:05:15+09:00",
+ "version": "20261218110015",
+ "updated_at": "2026-12-18T11:00:15+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -117,6 +117,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 196,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "맛꾼 메추리알 장조림 1kg 2개",
+   "option": "1kg · 2개",
+   "price": 10800,
+   "shipping": "무료배송",
+   "unit_price": "100g당 약 540원",
+   "hearts": 5,
+   "pick": "선착순특가 장조림 2kg 10,800원, 리뷰 16,000개 이상",
+   "deadline_text": "12/19 00:00 마감",
+   "expires_at": "2026-12-19T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/jhfIdvqa",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-18T11:00:14+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-03-24/2eca8ca1-f347-4ec1-bbfa-56e8042f5e2d.jpeg",
+   "checked_at": "2026-12-18T06:12:51+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
