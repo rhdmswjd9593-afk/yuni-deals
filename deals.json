@@ -1,6 +1,6 @@
 {
- "version": "20261219150017",
- "updated_at": "2026-12-19T15:00:17+09:00",
+ "version": "20261219150511",
+ "updated_at": "2026-12-19T15:05:11+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -323,6 +323,29 @@
    "checked_at": "2026-12-19T06:47:15+09:00",
    "lowest_30d": false,
    "discount": "71%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 240,
+   "platform": "coupang",
+   "category": "생활용품",
+   "title": "상덕 반려동물 높이조절 2구 스테인리스 식기",
+   "option": "흑백색 · 1개",
+   "price": 9830,
+   "shipping": "",
+   "unit_price": "",
+   "hearts": 3,
+   "pick": "스테인리스 2구 식기 61% 할인, 9,930원",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-20T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jAUbApkjYG",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-19T15:05:11+09:00",
+   "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/b65e/049c41cb115e8b1f6a1608dd7ac5db360763fcaf9bf657e6170dd3c21554.png",
+   "checked_at": "2026-12-19T07:31:40+09:00",
+   "lowest_30d": false,
+   "discount": "61%",
    "today_deal": false,
    "price_from": false
   }
