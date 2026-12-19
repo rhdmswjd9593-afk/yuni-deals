@@ -1,6 +1,6 @@
 {
- "version": "20261219160512",
- "updated_at": "2026-12-19T16:05:12+09:00",
+ "version": "20261219170016",
+ "updated_at": "2026-12-19T17:00:16+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -392,6 +392,29 @@
    "checked_at": "2026-12-19T07:31:40+09:00",
    "lowest_30d": false,
    "discount": "59%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 225,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "곰곰 묵은지 900g",
+   "option": "900g · 1개",
+   "price": 7590,
+   "shipping": "로켓프레시",
+   "unit_price": "100g당 약 843원",
+   "hearts": 4,
+   "pick": "곰곰 묵은지 900g 43% 할인, 반찬으로 자주 사는 것",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-20T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jAOX2ZHyLc",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-19T17:00:16+09:00",
+   "image": "",
+   "checked_at": "2026-12-19T06:47:15+09:00",
+   "lowest_30d": false,
+   "discount": "43%",
    "today_deal": false,
    "price_from": false
   }
