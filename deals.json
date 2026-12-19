@@ -1,6 +1,6 @@
 {
- "version": "20261219120015",
- "updated_at": "2026-12-19T12:00:15+09:00",
+ "version": "20261219120513",
+ "updated_at": "2026-12-19T12:05:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -185,6 +185,29 @@
    "checked_at": "2026-12-19T06:47:15+09:00",
    "lowest_30d": false,
    "discount": "47%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 237,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "울팜 국내산 자색양파 1kg 샐러드·피클용",
+   "option": "1kg · 1개",
+   "price": 5740,
+   "shipping": "",
+   "unit_price": "100g당 약 574원",
+   "hearts": 2,
+   "pick": "자색양파 1kg 33% 할인, 6,600원",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-20T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jATujtf6FU",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-19T12:05:13+09:00",
+   "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/bb0b/7b232b418e11e9e7925ab2710b59f34741007c05ed052f5626987503e214.jpg",
+   "checked_at": "2026-12-19T07:31:40+09:00",
+   "lowest_30d": false,
+   "discount": "33%",
    "today_deal": false,
    "price_from": false
   }
