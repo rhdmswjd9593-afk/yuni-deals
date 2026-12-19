@@ -1,6 +1,6 @@
 {
- "version": "20261219091014",
- "updated_at": "2026-12-19T09:10:14+09:00",
+ "version": "20261219100015",
+ "updated_at": "2026-12-19T10:00:15+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -70,6 +70,29 @@
    "checked_at": "2026-12-19T08:20:58+09:00",
    "lowest_30d": false,
    "discount": "75%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 226,
+   "platform": "coupang",
+   "category": "육아",
+   "title": "베베숲 오리지널 유아물티슈 캡형 100매 10팩",
+   "option": "100매 · 10팩",
+   "price": 12900,
+   "shipping": "로켓배송",
+   "unit_price": "1매 약 13원",
+   "hearts": 5,
+   "pick": "베베숲 유아물티슈 10팩 40% 할인, 대표 생필품",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-20T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jAO94LbGyO",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-19T10:00:15+09:00",
+   "image": "",
+   "checked_at": "2026-12-19T06:47:15+09:00",
+   "lowest_30d": false,
+   "discount": "40%",
    "today_deal": false,
    "price_from": false
   }
