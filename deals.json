@@ -1,6 +1,6 @@
 {
- "version": "20261219170514",
- "updated_at": "2026-12-19T17:05:14+09:00",
+ "version": "20261219180012",
+ "updated_at": "2026-12-19T18:00:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -438,6 +438,29 @@
    "checked_at": "2026-12-19T07:31:40+09:00",
    "lowest_30d": false,
    "discount": "55%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 231,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "이모뜰 국내산 수미 햇감자 2kg",
+   "option": "2kg · 1개",
+   "price": 6380,
+   "shipping": "무료배송",
+   "unit_price": "100g당 약 319원",
+   "hearts": 4,
+   "pick": "수미 햇감자 2kg 61% 할인, 6,450원",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-20T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jAR2sRbY5c",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-19T18:00:12+09:00",
+   "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/bd4b/94960e97f7e52d052f116437032ef4469f4083590da24eef3544f953c300.png",
+   "checked_at": "2026-12-19T07:31:40+09:00",
+   "lowest_30d": false,
+   "discount": "61%",
    "today_deal": false,
    "price_from": false
   }
