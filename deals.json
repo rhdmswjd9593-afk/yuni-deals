@@ -1,6 +1,6 @@
 {
- "version": "20261219160013",
- "updated_at": "2026-12-19T16:00:13+09:00",
+ "version": "20261219160512",
+ "updated_at": "2026-12-19T16:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -369,6 +369,29 @@
    "checked_at": "2026-12-19T06:47:15+09:00",
    "lowest_30d": false,
    "discount": "53%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 241,
+   "platform": "coupang",
+   "category": "생활용품",
+   "title": "키루에 이동식 행거 스탠드 옷걸이",
+   "option": "",
+   "price": 19990,
+   "shipping": "",
+   "unit_price": "",
+   "hearts": 3,
+   "pick": "이동식 행거 59% 할인, 23,000원",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-20T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jAUi1lLpGC",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-19T16:05:12+09:00",
+   "image": "",
+   "checked_at": "2026-12-19T07:31:40+09:00",
+   "lowest_30d": false,
+   "discount": "59%",
    "today_deal": false,
    "price_from": false
   }
